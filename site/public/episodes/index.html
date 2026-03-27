@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><title>Episode Archive</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&amp;family=Inter:ital,wght@0,400;0,600;1,400;1,600&amp;family=JetBrains Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="MoneyWise Wiki"/><meta property="og:title" content="Episode Archive"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Episode Archive"/><meta name="twitter:description" content="Episode Archive All 84 episodes of the MoneyWise podcast, sorted newest first."/><meta property="og:description" content="Episode Archive All 84 episodes of the MoneyWise podcast, sorted newest first."/><meta property="og:image:alt" content="Episode Archive All 84 episodes of the MoneyWise podcast, sorted newest first."/><meta property="og:image" content="https://moneywise.wiki/static/og-image.png"/><meta property="og:image:url" content="https://moneywise.wiki/static/og-image.png"/><meta name="twitter:image" content="https://moneywise.wiki/static/og-image.png"/><meta property="og:image:type" content="image/.png"/><meta property="twitter:domain" content="moneywise.wiki"/><meta property="og:url" content="https://moneywise.wiki/episodes/index"/><meta property="twitter:url" content="https://moneywise.wiki/episodes/index"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="Episode Archive All 84 episodes of the MoneyWise podcast, sorted newest first."/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" data-persist="true"/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiL1VzZXJzL2NoYXJsaWVkZWlzdC9EZXNrdG9wL05ldyBSb290IERvY3MvQ3JlYXRpdmUgSW50ZWxsaWdlbmNlIEFnZW5jeS93aWtpLXByb2plY3RzL21vbmV5d2lzZS13aWtpL3NpdGUvcXVhcnR6L2NvbXBvbmVudHMvc3R5bGVzIiwic291cmNlcyI6WyJtZXJtYWlkLmlubGluZS5zY3NzIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiJBQUFBO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTtFQUNBOztBQUdGO0VBQ0U7RUFDQTs7QUFHRjtFQUNFOzs7QUFLRjtFQUNFO0VBQ0E7OztBQUlKO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFOztBQUdGO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTtFQUNBOztBQUdGO0VBQ0U7RUFDQTs7QUFJSjtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7O0FBR0Y7RUFDRTs7QUFJRjtFQUNFO0VBQ0E7RUFDQSIsInNvdXJjZXNDb250ZW50IjpbIi5leHBhbmQtYnV0dG9uIHtcbiAgcG9zaXRpb246IGFic29sdXRlO1xuICBkaXNwbGF5OiBmbGV4O1xuICBmbG9hdDogcmlnaHQ7XG4gIHBhZGRpbmc6IDAuNHJlbTtcbiAgbWFyZ2luOiAwLjNyZW07XG4gIHJpZ2h0OiAwOyAvLyBOT1RFOiByaWdodCB3aWxsIGJlIHNldCBpbiBtZXJtYWlkLmlubGluZS50c1xuICBjb2xvcjogdmFyKC0tZ3JheSk7XG4gIGJvcmRlci1jb2xvcjogdmFyKC0tZGFyayk7XG4gIGJhY2tncm91bmQtY29sb3I6IHZhcigtLWxpZ2h0KTtcbiAgYm9yZGVyOiAxcHggc29saWQ7XG4gIGJvcmRlci1yYWRpdXM6IDVweDtcbiAgb3BhY2l0eTogMDtcbiAgdHJhbnNpdGlvbjogMC4ycztcblxuICAmID4gc3ZnIHtcbiAgICBmaWxsOiB2YXIoLS1saWdodCk7XG4gICAgZmlsdGVyOiBjb250cmFzdCgwLjMpO1xuICB9XG5cbiAgJjpob3ZlciB7XG4gICAgY3Vyc29yOiBwb2ludGVyO1xuICAgIGJvcmRlci1jb2xvcjogdmFyKC0tc2Vjb25kYXJ5KTtcbiAgfVxuXG4gICY6Zm9jdXMge1xuICAgIG91dGxpbmU6IDA7XG4gIH1cbn1cblxucHJlIHtcbiAgJjpob3ZlciA+IC5leHBhbmQtYnV0dG9uIHtcbiAgICBvcGFjaXR5OiAxO1xuICAgIHRyYW5zaXRpb246IDAuMnM7XG4gIH1cbn1cblxuI21lcm1haWQtY29udGFpbmVyIHtcbiAgcG9zaXRpb246IGZpeGVkO1xuICBjb250YWluOiBsYXlvdXQ7XG4gIHotaW5kZXg6IDk5OTtcbiAgbGVmdDogMDtcbiAgdG9wOiAwO1xuICB3aWR0aDogMTAwdnc7XG4gIGhlaWdodDogMTAwdmg7XG4gIG92ZXJmbG93OiBoaWRkZW47XG4gIGRpc3BsYXk6IG5vbmU7XG4gIGJhY2tkcm9wLWZpbHRlcjogYmx1cig0cHgpO1xuICBiYWNrZ3JvdW5kOiByZ2JhKDAsIDAsIDAsIDAuNSk7XG5cbiAgJi5hY3RpdmUge1xuICAgIGRpc3BsYXk6IGlubGluZS1ibG9jaztcbiAgfVxuXG4gICYgPiAjbWVybWFpZC1zcGFjZSB7XG4gICAgYm9yZGVyOiAxcHggc29saWQgdmFyKC0tbGlnaHRncmF5KTtcbiAgICBiYWNrZ3JvdW5kLWNvbG9yOiB2YXIoLS1saWdodCk7XG4gICAgYm9yZGVyLXJhZGl1czogNXB4O1xuICAgIHBvc2l0aW9uOiBmaXhlZDtcbiAgICB0b3A6IDUwJTtcbiAgICBsZWZ0OiA1MCU7XG4gICAgdHJhbnNmb3JtOiB0cmFuc2xhdGUoLTUwJSwgLTUwJSk7XG4gICAgaGVpZ2h0OiA4MHZoO1xuICAgIHdpZHRoOiA4MHZ3O1xuICAgIG92ZXJmbG93OiBoaWRkZW47XG5cbiAgICAmID4gLm1lcm1haWQtY29udGVudCB7XG4gICAgICBwb3NpdGlvbjogcmVsYXRpdmU7XG4gICAgICB0cmFuc2Zvcm0tb3JpZ2luOiAwIDA7XG4gICAgICB0cmFuc2l0aW9uOiB0cmFuc2Zvcm0gMC4xcyBlYXNlO1xuICAgICAgb3ZlcmZsb3c6IHZpc2libGU7XG4gICAgICBtaW4taGVpZ2h0OiAyMDBweDtcbiAgICAgIG1pbi13aWR0aDogMjAwcHg7XG5cbiAgICAgIHByZSB7XG4gICAgICAgIG1hcmdpbjogMDtcbiAgICAgICAgYm9yZGVyOiBub25lO1xuICAgICAgfVxuXG4gICAgICBzdmcge1xuICAgICAgICBtYXgtd2lkdGg6IG5vbmU7XG4gICAgICAgIGhlaWdodDogYXV0bztcbiAgICAgIH1cbiAgICB9XG5cbiAgICAmID4gLm1lcm1haWQtY29udHJvbHMge1xuICAgICAgcG9zaXRpb246IGFic29sdXRlO1xuICAgICAgYm90dG9tOiAyMHB4O1xuICAgICAgcmlnaHQ6IDIwcHg7XG4gICAgICBkaXNwbGF5OiBmbGV4O1xuICAgICAgZ2FwOiA4cHg7XG4gICAgICBwYWRkaW5nOiA4cHg7XG4gICAgICBiYWNrZ3JvdW5kOiB2YXIoLS1saWdodCk7XG4gICAgICBib3JkZXI6IDFweCBzb2xpZCB2YXIoLS1saWdodGdyYXkpO1xuICAgICAgYm9yZGVyLXJhZGl1czogNnB4O1xuICAgICAgYm94LXNoYWRvdzogMCAycHggNHB4IHJnYmEoMCwgMCwgMCwgMC4xKTtcbiAgICAgIHotaW5kZXg6IDI7XG5cbiAgICAgIC5tZXJtYWlkLWNvbnRyb2wtYnV0dG9uIHtcbiAgICAgICAgZGlzcGxheTogZmxleDtcbiAgICAgICAgYWxpZ24taXRlbXM6IGNlbnRlcjtcbiAgICAgICAganVzdGlmeS1jb250ZW50OiBjZW50ZXI7XG4gICAgICAgIHdpZHRoOiAzMnB4O1xuICAgICAgICBoZWlnaHQ6IDMycHg7XG4gICAgICAgIHBhZGRpbmc6IDA7XG4gICAgICAgIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgICAgIGJhY2tncm91bmQ6IHZhcigtLWxpZ2h0KTtcbiAgICAgICAgY29sb3I6IHZhcigtLWRhcmspO1xuICAgICAgICBib3JkZXItcmFkaXVzOiA0cHg7XG4gICAgICAgIGN1cnNvcjogcG9pbnRlcjtcbiAgICAgICAgZm9udC1zaXplOiAxNnB4O1xuICAgICAgICBmb250LWZhbWlseTogdmFyKC0tYm9keUZvbnQpO1xuICAgICAgICB0cmFuc2l0aW9uOiBhbGwgMC4ycyBlYXNlO1xuXG4gICAgICAgICY6aG92ZXIge1xuICAgICAgICAgIGJhY2tncm91bmQ6IHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgICAgIH1cblxuICAgICAgICAmOmFjdGl2ZSB7XG4gICAgICAgICAgdHJhbnNmb3JtOiB0cmFuc2xhdGVZKDFweCk7XG4gICAgICAgIH1cblxuICAgICAgICAvLyBTdHlsZSB0aGUgcmVzZXQgYnV0dG9uIGRpZmZlcmVudGx5XG4gICAgICAgICY6bnRoLWNoaWxkKDIpIHtcbiAgICAgICAgICB3aWR0aDogYXV0bztcbiAgICAgICAgICBwYWRkaW5nOiAwIDEycHg7XG4gICAgICAgICAgZm9udC1zaXplOiAxNHB4O1xuICAgICAgICB9XG4gICAgICB9XG4gICAgfVxuICB9XG59XG4iXX0= */</style><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" data-persist="true"/><script src="../prescript.js" type="application/javascript" data-persist="true"></script><script type="application/javascript" data-persist="true">const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://moneywise.wiki/index.xml"/></head><body data-slug="episodes/index"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">MoneyWise Wiki</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>Search</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="Search for something" placeholder="Search for something"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="Dark mode"><title>Dark mode</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="Light mode"><title>Light mode</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="open" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>{let order=[\&quot;core-concepts\&quot;,\&quot;exits-liquidity\&quot;,\&quot;investment-strategies\&quot;,\&quot;spending-lifestyle\&quot;,\&quot;key-people\&quot;],aIdx=order.indexOf(a.slugSegment??\&quot;\&quot;),bIdx=order.indexOf(b.slugSegment??\&quot;\&quot;);return aIdx!==-1&amp;&amp;bIdx!==-1?aIdx-bIdx:aIdx!==-1?-1:bIdx!==-1?1:a.displayName.localeCompare(b.displayName)}&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-12"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>Explorer</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-12" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-3"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>Episode Archive</a></div></nav><h1 class="article-title">Episode Archive</h1><p show-comma="true" class="content-meta"><time datetime="2026-02-05T22:03:24.507Z">Feb 05, 2026</time><span>5 min read</span></p></div></div><div class="popover-hint"><article class><h1 id="episode-archive">Episode Archive<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#episode-archive" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<p>All 84 episodes of the MoneyWise podcast, sorted newest first.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>#</th><th>Date</th><th>Title</th><th>Duration</th></tr></thead><tbody><tr><td>85</td><td>2025-12-30</td><td><a href="../episodes/85-five-founders-same-exit-value-wildly-different-payouts" class="internal alias" data-slug="episodes/85-five-founders-same-exit-value-wildly-different-payouts">Five Founders, Same Exit Value – Wildly Different Payouts</a></td><td>20:33</td></tr><tr><td>84</td><td>2025-12-23</td><td><a href="../episodes/84-these-5-traits-predict-founder-success" class="internal alias" data-slug="episodes/84-these-5-traits-predict-founder-success">These 5 Traits Predict Founder Success</a></td><td>17:48</td></tr><tr><td>83</td><td>2025-12-16</td><td><a href="../episodes/83-weird-side-bets-that-made-founders-millions" class="internal alias" data-slug="episodes/83-weird-side-bets-that-made-founders-millions">Weird Side Bets That Made Founders Millions</a></td><td>20:42</td></tr><tr><td>82</td><td>2025-12-09</td><td><a href="../episodes/82-5-luxury-purchases-that-are-actually-worth-it" class="internal alias" data-slug="episodes/82-5-luxury-purchases-that-are-actually-worth-it">5 Luxury Purchases That Are Actually Worth It</a></td><td>21:43</td></tr><tr><td>81</td><td>2025-12-02</td><td><a href="../episodes/81-why-some-founders-dont-pay-themselves" class="internal alias" data-slug="episodes/81-why-some-founders-dont-pay-themselves">Why Some Founders Don’t Pay Themselves</a></td><td>15:21</td></tr><tr><td>80</td><td>2025-11-25</td><td><a href="../episodes/80-youre-not-a-successful-founder-until-you-do-this" class="internal alias" data-slug="episodes/80-youre-not-a-successful-founder-until-you-do-this">You’re Not a Successful Founder Until You Do This</a></td><td>19:02</td></tr><tr><td>79</td><td>2025-11-18</td><td><a href="../episodes/79-i-built-a-9m-company-and-got-nothing" class="internal alias" data-slug="episodes/79-i-built-a-9m-company-and-got-nothing">I Built a $9M Company And Got Nothing</a></td><td>33:56</td></tr><tr><td>78</td><td>2025-11-11</td><td><a href="../episodes/78-he-built-a-20m-brand-without-a-media-background" class="internal alias" data-slug="episodes/78-he-built-a-20m-brand-without-a-media-background">He Built a $20M Brand Without a Media Background</a></td><td>40:32</td></tr><tr><td>77</td><td>2025-11-04</td><td><a href="../episodes/77-the-founder-exit-report-what-happens-when-you-sell-a-company" class="internal alias" data-slug="episodes/77-the-founder-exit-report-what-happens-when-you-sell-a-company">The Founder Exit Report: What Happens When You Sell a Company?</a></td><td>21:30</td></tr><tr><td>76</td><td>2025-10-28</td><td><a href="../episodes/76-what-no-one-tells-you-about-scaling-fast" class="internal alias" data-slug="episodes/76-what-no-one-tells-you-about-scaling-fast">What No One Tells You About Scaling Fast</a></td><td>45:22</td></tr><tr><td>75</td><td>2025-10-21</td><td><a href="../episodes/75-40-restaurants-in-5-years-the-blueprint-behind-a-100m-sushi" class="internal alias" data-slug="episodes/75-40-restaurants-in-5-years-the-blueprint-behind-a-100m-sushi">40 Restaurants in 5 Years: The Blueprint Behind a $100M Sushi Empire</a></td><td>38:11</td></tr><tr><td>74</td><td>2025-10-14</td><td><a href="../episodes/74-he-sold-for-200m-then-watched-the-business-implode" class="internal alias" data-slug="episodes/74-he-sold-for-200m-then-watched-the-business-implode">He Sold for $200M – Then Watched the Business Implode</a></td><td>37:03</td></tr><tr><td>73</td><td>2025-10-07</td><td><a href="../episodes/73-how-they-built-a-745m-company-together-and-stay-married" class="internal alias" data-slug="episodes/73-how-they-built-a-745m-company-together-and-stay-married">How They Built a $745M Company Together and Stay Married</a></td><td>41:47</td></tr><tr><td>72</td><td>2025-09-30</td><td><a href="../episodes/72-i-sold-my-company-for-22m-heres-why-i-bought-it-back" class="internal alias" data-slug="episodes/72-i-sold-my-company-for-22m-heres-why-i-bought-it-back">I Sold My Company for $22M. Here’s Why I Bought It Back.</a></td><td>36:45</td></tr><tr><td>71</td><td>2025-09-23</td><td><a href="../episodes/71-i-chose-fun-over-profit-and-i-regret-it" class="internal alias" data-slug="episodes/71-i-chose-fun-over-profit-and-i-regret-it">I Chose Fun Over Profit…. And I Regret It</a></td><td>37:50</td></tr><tr><td>70</td><td>2025-09-16</td><td><a href="../episodes/70-12-million-exit-did-he-just-get-lucky" class="internal alias" data-slug="episodes/70-12-million-exit-did-he-just-get-lucky">$12 Million Exit… Did He Just Get Lucky?</a></td><td>35:04</td></tr><tr><td>69</td><td>2025-09-09</td><td><a href="../episodes/69-rajiv-khaneja-made-millions-young-then-refused-to-upgrade" class="internal alias" data-slug="episodes/69-rajiv-khaneja-made-millions-young-then-refused-to-upgrade">Rajiv Khaneja Made Millions Young, Then Refused to Upgrade His Lifestyle</a></td><td>49:41</td></tr><tr><td>68</td><td>2025-09-02</td><td><a href="../episodes/68-why-ali-abdaal-thinks-6-figure-freedom-beats-a-9-figure-exit" class="internal alias" data-slug="episodes/68-why-ali-abdaal-thinks-6-figure-freedom-beats-a-9-figure-exit">Why Ali Abdaal Thinks 6-Figure Freedom Beats a 9-Figure Exit</a></td><td>48:20</td></tr><tr><td>67</td><td>2025-08-26</td><td><a href="../episodes/67-rob-townsend-the-10m-advisor-who-thinks-youre-investing-all" class="internal alias" data-slug="episodes/67-rob-townsend-the-10m-advisor-who-thinks-youre-investing-all">Rob Townsend: The $10M Advisor Who Thinks You’re Investing All Wrong</a></td><td>52:00</td></tr><tr><td>66</td><td>2025-08-19</td><td><a href="../episodes/66-the-high-end-art-market-strategy-status-and-serious-returns" class="internal alias" data-slug="episodes/66-the-high-end-art-market-strategy-status-and-serious-returns">The High-End Art Market: Strategy, Status, and Serious Returns</a></td><td>46:05</td></tr><tr><td>65</td><td>2025-08-05</td><td><a href="../episodes/65-a-150m-ride-private-equity-planes-a-1m-butt-tattoo" class="internal" data-slug="episodes/65-a-150m-ride-private-equity-planes-a-1m-butt-tattoo">A <span class="katex-error" title="ParseError: KaTeX parse error: Expected 'EOF', got '&amp;' at position 36: …quity, Planes, &amp;̲ a " style="color:#cc0000;">150M Ride: Private Equity, Planes, &amp; a </span>1M Butt Tattoo</a></td><td>44:05</td></tr><tr><td>64</td><td>2025-08-12</td><td><a href="../episodes/64-this-is-how-much-alex-hormozi-is-actually-worth" class="internal alias" data-slug="episodes/64-this-is-how-much-alex-hormozi-is-actually-worth">This is How Much Alex Hormozi is Actually Worth</a></td><td>42:54</td></tr><tr><td>63</td><td>2025-07-29</td><td><a href="../episodes/63-she-died-now-she-charges-1m-to-help-the-wealthy-find-love" class="internal alias" data-slug="episodes/63-she-died-now-she-charges-1m-to-help-the-wealthy-find-love">She Died. Now She Charges $1M to Help the Wealthy Find Love.</a></td><td>42:21</td></tr><tr><td>61</td><td>2025-07-14</td><td><a href="../episodes/61-15-years-doing-what-i-hated-8-figure-exit-worth-it" class="internal alias" data-slug="episodes/61-15-years-doing-what-i-hated-8-figure-exit-worth-it">15 Years Doing What I Hated… 8-Figure Exit. Worth It?</a></td><td>46:32</td></tr><tr><td>60</td><td>2025-07-08</td><td><a href="../episodes/60-10m-net-worth-25m-cashflow-no-plans-to-exit" class="internal" data-slug="episodes/60-10m-net-worth-25m-cashflow-no-plans-to-exit"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord">10</span><span class="mord mathnormal" style="margin-right:0.10903em;">MN</span><span class="mord mathnormal">e</span><span class="mord mathnormal">t</span><span class="mord mathnormal" style="margin-right:0.13889em;">W</span><span class="mord mathnormal" style="margin-right:0.02778em;">or</span><span class="mord mathnormal">t</span><span class="mord mathnormal">h</span><span class="mord">.</span></span></span></span>2.5M Cashflow. No Plans to Exit.</a></td><td>44:39</td></tr><tr><td>59</td><td>2025-07-01</td><td><a href="../episodes/59-10m-vs-100m-the-difference-between-being-rich-and-really" class="internal" data-slug="episodes/59-10m-vs-100m-the-difference-between-being-rich-and-really"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">10</span><span class="mord mathnormal" style="margin-right:0.10903em;">M</span><span class="mord mathnormal" style="margin-right:0.03588em;">v</span><span class="mord mathnormal">s</span></span></span></span>100M: The Difference Between Being Rich and Really Rich</a></td><td>22:59</td></tr><tr><td>58</td><td>2025-06-24</td><td><a href="../episodes/58-re-up-im-worth-500m-heres-what-i-regret-and-dont-spending" class="internal alias" data-slug="episodes/58-re-up-im-worth-500m-heres-what-i-regret-and-dont-spending">Re-Up: I’m Worth ~ $500m. Here’s What I Regret (And Don’t) Spending On with Andrew Wilkinson</a></td><td>34:47</td></tr><tr><td>57</td><td>2025-06-17</td><td><a href="../episodes/57-i-let-go-of-the-hustle-embraced-feminine-leadership-built" class="internal alias" data-slug="episodes/57-i-let-go-of-the-hustle-embraced-feminine-leadership-built">I Let Go of the Hustle. Embraced Feminine Leadership. Built $10M.</a></td><td>43:59</td></tr><tr><td>56</td><td>2025-06-10</td><td><a href="../episodes/56-how-much-does-it-really-cost-to-fly-private" class="internal alias" data-slug="episodes/56-how-much-does-it-really-cost-to-fly-private">How Much Does It Really Cost to Fly Private?</a></td><td>39:16</td></tr><tr><td>55</td><td>2025-06-03</td><td>[$60M Exit, 25+ Deals, and Why Angel Investing Isn’t For Most</td><td>Auren Hoffman](episodes/55-60m-exit-25-deals-and-why-angel-investing-isnt-for-most)</td></tr><tr><td>54</td><td>2025-05-27</td><td><a href="../episodes/54-how-nick-huber-stays-humble-with-a-50m-net-worth-and-25k" class="internal alias" data-slug="episodes/54-how-nick-huber-stays-humble-with-a-50m-net-worth-and-25k">How Nick Huber Stays Humble with a $50m Net Worth and 25k Burn</a></td><td>43:47</td></tr><tr><td>53</td><td>2025-05-20</td><td><a href="../episodes/53-100m-exit-then-i-failed-why-70-of-second-time-founders-do" class="internal alias" data-slug="episodes/53-100m-exit-then-i-failed-why-70-of-second-time-founders-do">+$100M Exit, Then I Failed. Why 70% of Second-Time Founders Do Too.</a></td><td>1:01:10</td></tr><tr><td>52</td><td>2025-05-13</td><td><a href="../episodes/52-my-70m-exit-collapsed-days-before-signing" class="internal alias" data-slug="episodes/52-my-70m-exit-collapsed-days-before-signing">My $70M Exit Collapsed Days Before Signing</a></td><td>41:57</td></tr><tr><td>51</td><td>2025-05-06</td><td><a href="../episodes/51-100k-buy-in-160m-exit-then-40kmonth-on-living-the-dream" class="internal" data-slug="episodes/51-100k-buy-in-160m-exit-then-40kmonth-on-living-the-dream"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord">100</span><span class="mord mathnormal" style="margin-right:0.07153em;">K</span><span class="mord mathnormal" style="margin-right:0.05017em;">B</span><span class="mord mathnormal">u</span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.07847em;">I</span><span class="mord mathnormal">n</span><span class="mord">.</span></span></span></span>160M Exit. Then $40K/Month on ‘Living the Dream’… Almost.</a></td><td>42:35</td></tr><tr><td>50</td><td>2025-04-29</td><td>[$100M Lifestyle, Billionaire Family — The Call That Changed Everything</td><td>Alex Peykoff](episodes/50-100m-lifestyle-billionaire-family-the-call-that-changed)</td></tr><tr><td>49</td><td>2025-04-22</td><td><a href="../episodes/49-10m-and-total-freedom-i-left-the-family-empire-to-build-my" class="internal alias" data-slug="episodes/49-10m-and-total-freedom-i-left-the-family-empire-to-build-my">$10M and Total Freedom, I Left the Family Empire to Build My Own</a></td><td>44:10</td></tr><tr><td>48</td><td>2025-04-15</td><td><a href="../episodes/48-13m-but-zero-cash-why-net-worth-is-a-lie" class="internal alias" data-slug="episodes/48-13m-but-zero-cash-why-net-worth-is-a-lie">$13M But Zero Cash: Why Net Worth Is a Lie</a></td><td>52:21</td></tr><tr><td>47</td><td>2025-04-08</td><td><a href="../episodes/47-i-asked-100-millionaires-if-money-makes-you-happy" class="internal alias" data-slug="episodes/47-i-asked-100-millionaires-if-money-makes-you-happy">I Asked 100+ Millionaires If Money Makes You Happy</a></td><td>33:51</td></tr><tr><td>46</td><td>2025-04-01</td><td><a href="../episodes/46-32m-exit-left-the-us-built-a-15kmonth-life-in-japan" class="internal" data-slug="episodes/46-32m-exit-left-the-us-built-a-15kmonth-life-in-japan"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">32</span><span class="mord mathnormal" style="margin-right:0.05764em;">ME</span><span class="mord mathnormal">x</span><span class="mord mathnormal">i</span><span class="mord mathnormal">t</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">:</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">L</span><span class="mord mathnormal">e</span><span class="mord mathnormal" style="margin-right:0.10764em;">f</span><span class="mord mathnormal">tt</span><span class="mord mathnormal">h</span><span class="mord mathnormal">e</span><span class="mord mathnormal" style="margin-right:0.10903em;">U</span><span class="mord">.</span><span class="mord mathnormal" style="margin-right:0.05764em;">S</span><span class="mord">.</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.05017em;">B</span><span class="mord mathnormal">u</span><span class="mord mathnormal">i</span><span class="mord mathnormal">lt</span><span class="mord mathnormal">a</span></span></span></span>15K/Month Life in Japan</a></td><td>49:03</td></tr><tr><td>45</td><td>2025-03-25</td><td><a href="../episodes/45-im-worth-50m-and-have-no-idea-what-to-do-with-my-life" class="internal alias" data-slug="episodes/45-im-worth-50m-and-have-no-idea-what-to-do-with-my-life">I’m worth $50m and Have No Idea What To Do With My Life</a></td><td>57:44</td></tr><tr><td>44</td><td>2025-03-18</td><td><a href="../episodes/44-inside-the-30m-exit-of-a-socialist-buddhist" class="internal alias" data-slug="episodes/44-inside-the-30m-exit-of-a-socialist-buddhist">Inside the $30M Exit of a Socialist Buddhist</a></td><td>46:37</td></tr><tr><td>43</td><td>2025-03-11</td><td><a href="../episodes/43-i-sold-for-100m-and-now-i-spend-1myear" class="internal" data-slug="episodes/43-i-sold-for-100m-and-now-i-spend-1myear">I Sold for <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">100</span><span class="mord mathnormal" style="margin-right:0.10903em;">M</span><span class="mord mathnormal">an</span><span class="mord mathnormal">d</span><span class="mord mathnormal" style="margin-right:0.10903em;">N</span><span class="mord mathnormal">o</span><span class="mord mathnormal" style="margin-right:0.02691em;">w</span><span class="mord mathnormal" style="margin-right:0.07847em;">I</span><span class="mord mathnormal">Sp</span><span class="mord mathnormal">e</span><span class="mord mathnormal">n</span><span class="mord mathnormal">d</span></span></span></span>1M/Year</a></td><td>47:57</td></tr><tr><td>42</td><td>2025-03-04</td><td><a href="../episodes/42-how-tommy-mello-became-a-billionaire-painting-garage-doors" class="internal alias" data-slug="episodes/42-how-tommy-mello-became-a-billionaire-painting-garage-doors">How Tommy Mello Became a Billionaire Painting Garage Doors (And How He Shares the Wealth)</a></td><td>30:47</td></tr><tr><td>41</td><td>2025-02-25</td><td><a href="../episodes/41-i-fast-forwarded-my-life-10-years-how-geo-arbitrage-3xd-my" class="internal alias" data-slug="episodes/41-i-fast-forwarded-my-life-10-years-how-geo-arbitrage-3xd-my">”I Fast-Forwarded My Life 10 Years”: How Geo-Arbitrage 3X’d My Wealth and Changed My Life</a></td><td>32:06</td></tr><tr><td>40</td><td>2025-02-18</td><td><a href="../episodes/40-how-comic-books-are-making-me-richer-with-rob-walling" class="internal alias" data-slug="episodes/40-how-comic-books-are-making-me-richer-with-rob-walling">How Comic Books Are Making Me Richer with Rob Walling</a></td><td>43:46</td></tr><tr><td>39</td><td>2025-02-11</td><td><a href="../episodes/39-from-startup-to-40m-exit-and-were-still-just-brothers" class="internal alias" data-slug="episodes/39-from-startup-to-40m-exit-and-were-still-just-brothers">From Startup to $40M Exit – And We’re Still Just Brothers</a></td><td>44:07</td></tr><tr><td>38</td><td>2025-02-04</td><td><a href="../episodes/38-elon-musks-acquisition-made-me-50m-but-fatherhood-redefined" class="internal alias" data-slug="episodes/38-elon-musks-acquisition-made-me-50m-but-fatherhood-redefined">Elon Musk’s Acquisition Made Me $50M, But Fatherhood Redefined My Life</a></td><td>46:31</td></tr><tr><td>37</td><td>2025-01-28</td><td><a href="../episodes/37-500m-and-still-asking-whats-next-peter-wokwiczs-guide-to" class="internal alias" data-slug="episodes/37-500m-and-still-asking-whats-next-peter-wokwiczs-guide-to">$500M and Still Asking “What’s Next?”: Peter Wokwicz’s Guide to Curiosity-Driven Success</a></td><td>41:52</td></tr><tr><td>36</td><td>2025-01-21</td><td><a href="../episodes/36-miniwise-why-checking-your-portfolio-every-day-might-be" class="internal alias" data-slug="episodes/36-miniwise-why-checking-your-portfolio-every-day-might-be">MiniWise: Why Checking Your Portfolio Every Day Might Be Ruining Your Life</a></td><td>13:11</td></tr><tr><td>35</td><td>2025-01-14</td><td><a href="../episodes/35-the-300-million-exit-thats-funding-humanitys-future-with" class="internal alias" data-slug="episodes/35-the-300-million-exit-thats-funding-humanitys-future-with">The $300 Million Exit That’s Funding Humanity’s Future with Bryan Johnson</a></td><td>46:21</td></tr><tr><td>34</td><td>2025-01-07</td><td><a href="../episodes/34-when-the-numbers-define-you-life-after-a-50m-exit" class="internal alias" data-slug="episodes/34-when-the-numbers-define-you-life-after-a-50m-exit">When the Numbers Define You: Life After a $50M Exit</a></td><td>43:41</td></tr><tr><td>33</td><td>2024-12-31</td><td><a href="../episodes/33-is-a-24000-sq-ft-home-worth-it" class="internal alias" data-slug="episodes/33-is-a-24000-sq-ft-home-worth-it">Is a 24,000 sq ft Home Worth It?</a></td><td>35:29</td></tr><tr><td>32</td><td>2024-12-24</td><td><a href="../episodes/32-how-neil-patel-spends-200k-a-month" class="internal alias" data-slug="episodes/32-how-neil-patel-spends-200k-a-month">How Neil Patel Spends $200K a Month</a></td><td>31:13</td></tr><tr><td>31</td><td>2024-12-17</td><td><a href="../episodes/31-1b-and-counting-steve-houghtons-five-pillars-for-living-a" class="internal alias" data-slug="episodes/31-1b-and-counting-steve-houghtons-five-pillars-for-living-a">$1B and Counting: Steve Houghton’s Five Pillars for Living a Truly Wealthy Life</a></td><td>39:33</td></tr><tr><td>30</td><td>2024-12-10</td><td><a href="../episodes/30-re-run-why-someone-worth-150m-liquid-only-spends-5k-monthly" class="internal" data-slug="episodes/30-re-run-why-someone-worth-150m-liquid-only-spends-5k-monthly">Re-Run: Why Someone Worth <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">150</span><span class="mord mathnormal" style="margin-right:0.10903em;">M</span><span class="mord mathnormal">L</span><span class="mord mathnormal">i</span><span class="mord mathnormal" style="margin-right:0.03588em;">q</span><span class="mord mathnormal">u</span><span class="mord mathnormal">i</span><span class="mord mathnormal">d</span><span class="mord mathnormal" style="margin-right:0.02778em;">O</span><span class="mord mathnormal">n</span><span class="mord mathnormal" style="margin-right:0.01968em;">l</span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mord mathnormal">Sp</span><span class="mord mathnormal">e</span><span class="mord mathnormal">n</span><span class="mord mathnormal">d</span><span class="mord mathnormal">s</span></span></span></span>5K Monthly</a></td><td>42:19</td></tr><tr><td>29</td><td>2024-12-04</td><td><a href="../episodes/29-a-25b-exit-and-the-risks-nobody-talks-about" class="internal alias" data-slug="episodes/29-a-25b-exit-and-the-risks-nobody-talks-about">A $2.5B Exit and The Risks Nobody Talks About</a></td><td>35:04</td></tr><tr><td>28</td><td>2024-11-26</td><td><a href="../episodes/28-sold-for-80-million-then-hit-rock-bottom" class="internal alias" data-slug="episodes/28-sold-for-80-million-then-hit-rock-bottom">Sold For $80 Million - Then Hit Rock Bottom</a></td><td>38:05</td></tr><tr><td>27</td><td>2024-11-19</td><td><a href="../episodes/27-7-million-at-18-to-112-million-in-assets-how-jacob-turner" class="internal" data-slug="episodes/27-7-million-at-18-to-112-million-in-assets-how-jacob-turner"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord">7</span><span class="mord mathnormal" style="margin-right:0.10903em;">M</span><span class="mord mathnormal">i</span><span class="mord mathnormal" style="margin-right:0.01968em;">ll</span><span class="mord mathnormal">i</span><span class="mord mathnormal">o</span><span class="mord mathnormal">na</span><span class="mord mathnormal">t</span><span class="mord">18</span><span class="mord mathnormal">t</span><span class="mord mathnormal">o</span></span></span></span>112 Million in Assets: How Jacob Turner Built a Business After the MLB</a></td><td>41:09</td></tr><tr><td>26</td><td>2024-10-29</td><td><a href="../episodes/26-top-money-and-life-secrets-from-25-millionaires-what-you" class="internal alias" data-slug="episodes/26-top-money-and-life-secrets-from-25-millionaires-what-you">Top Money and Life Secrets from 25 Millionaires: What You Should REALLY Know</a></td><td>31:05</td></tr><tr><td>24</td><td>2024-10-15</td><td><a href="../episodes/24-100m-net-worth-5m-income-how-i-used-money-to-handle-a" class="internal" data-slug="episodes/24-100m-net-worth-5m-income-how-i-used-money-to-handle-a"><span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">100</span><span class="mord mathnormal" style="margin-right:0.10903em;">MN</span><span class="mord mathnormal">e</span><span class="mord mathnormal">t</span><span class="mord mathnormal" style="margin-right:0.13889em;">W</span><span class="mord mathnormal" style="margin-right:0.02778em;">or</span><span class="mord mathnormal">t</span><span class="mord mathnormal">h</span><span class="mpunct">,</span></span></span></span>5M Income: How I used money to handle a cancer diagnosis</a></td><td>45:30</td></tr><tr><td>23</td><td>2024-10-08</td><td><a href="../episodes/23-im-worth-about-3-billion-what-happens-when-you-dont-sell" class="internal alias" data-slug="episodes/23-im-worth-about-3-billion-what-happens-when-you-dont-sell">“I’m worth about $3 billion” What Happens When You DON’T Sell Your Business</a></td><td>43:52</td></tr><tr><td>22</td><td>2024-10-01</td><td><a href="../episodes/22-i-thought-i-had-the-midas-touch-how-an-80m-success-led-to-a" class="internal alias" data-slug="episodes/22-i-thought-i-had-the-midas-touch-how-an-80m-success-led-to-a">”I Thought I Had the Midas Touch”: How an $80M Success Led to a Major Failure</a></td><td>38:16</td></tr><tr><td>21</td><td>2024-09-24</td><td><a href="../episodes/21-how-i-quit-the-hustle-to-enjoy-life-getting-off-the" class="internal alias" data-slug="episodes/21-how-i-quit-the-hustle-to-enjoy-life-getting-off-the">”How I quit the hustle to enjoy life”: Getting Off the Treadmill with a $15m Net Worth</a></td><td>41:05</td></tr><tr><td>20</td><td>2024-09-17</td><td><a href="../episodes/20-what-its-like-to-be-worth-50m-in-a-2400-person-town" class="internal alias" data-slug="episodes/20-what-its-like-to-be-worth-50m-in-a-2400-person-town">What It’s Like to be Worth $50M in a 2400 Person Town</a></td><td>37:12</td></tr><tr><td>19</td><td>2024-09-10</td><td><a href="../episodes/19-i-didnt-have-any-idea-what-i-was-spending-nearly-burning" class="internal alias" data-slug="episodes/19-i-didnt-have-any-idea-what-i-was-spending-nearly-burning">”I didn’t have any idea what I was spending:” Nearly Burning Through a $13M Exit</a></td><td>40:09</td></tr><tr><td>18</td><td>2024-08-20</td><td><a href="../episodes/18-how-to-not-ruin-your-kids-with-your-wealth-ft-dr-becky" class="internal alias" data-slug="episodes/18-how-to-not-ruin-your-kids-with-your-wealth-ft-dr-becky">How to Not Ruin Your Kids with Your Wealth ft. Dr. Becky</a></td><td>42:03</td></tr><tr><td>17</td><td>2024-08-13</td><td><a href="../episodes/17-what-its-like-to-lose-95-of-your-net-worth-overnight" class="internal alias" data-slug="episodes/17-what-its-like-to-lose-95-of-your-net-worth-overnight">What It’s Like to Lose 95% of Your Net Worth Overnight</a></td><td>41:25</td></tr><tr><td>16</td><td>2024-08-06</td><td><a href="../episodes/16-when-do-you-tell-your-date-youre-rich" class="internal alias" data-slug="episodes/16-when-do-you-tell-your-date-youre-rich">When Do You Tell Your Date You’re Rich?</a></td><td>32:03</td></tr><tr><td>15</td><td>2024-07-30</td><td><a href="../episodes/15-be-careful-who-you-choose-to-spend-the-rest-of-your-money" class="internal alias" data-slug="episodes/15-be-careful-who-you-choose-to-spend-the-rest-of-your-money">Be Careful Who You Choose to Spend the Rest of Your Money With</a></td><td>32:35</td></tr><tr><td>14</td><td>2024-07-23</td><td><a href="../episodes/14-how-much-money-ankur-nagpal-needs-to-be-happy-for-life" class="internal alias" data-slug="episodes/14-how-much-money-ankur-nagpal-needs-to-be-happy-for-life">How Much Money Ankur Nagpal Needs to be Happy for Life</a></td><td>29:13</td></tr><tr><td>13</td><td>2024-07-16</td><td><a href="../episodes/13-from-175k-to-over-100m-anne-mahlums-journey-of-all-in-bets" class="internal" data-slug="episodes/13-from-175k-to-over-100m-anne-mahlums-journey-of-all-in-bets">From <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">175</span><span class="mord mathnormal" style="margin-right:0.07153em;">K</span><span class="mord mathnormal">t</span><span class="mord mathnormal">o</span><span class="mord mathnormal" style="margin-right:0.02778em;">O</span><span class="mord mathnormal" style="margin-right:0.03588em;">v</span><span class="mord mathnormal" style="margin-right:0.02778em;">er</span></span></span></span>100M: Anne Mahlum’s Journey of All-In Bets and Astonishing Success</a></td><td>55:34</td></tr><tr><td>12</td><td>2024-07-09</td><td><a href="../episodes/12-its-easy-to-spend-but-hard-to-spend-well" class="internal alias" data-slug="episodes/12-its-easy-to-spend-but-hard-to-spend-well">It’s Easy to Spend but Hard to Spend Well</a></td><td>31:01</td></tr><tr><td>11</td><td>2024-07-02</td><td><a href="../episodes/11-what-are-you-willing-to-sacrifice-to-be-wealthy-with-scott" class="internal alias" data-slug="episodes/11-what-are-you-willing-to-sacrifice-to-be-wealthy-with-scott">What Are You Willing to Sacrifice to be Wealthy? with Scott Galloway</a></td><td>44:52</td></tr><tr><td>10</td><td>2024-06-25</td><td><a href="../episodes/10-from-500k-personal-monthly-cash-flow-to-a-26m-exit" class="internal" data-slug="episodes/10-from-500k-personal-monthly-cash-flow-to-a-26m-exit">From <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">500</span><span class="mord mathnormal" style="margin-right:0.07153em;">K</span><span class="mord mathnormal" style="margin-right:0.13889em;">P</span><span class="mord mathnormal">erso</span><span class="mord mathnormal">na</span><span class="mord mathnormal" style="margin-right:0.10903em;">lM</span><span class="mord mathnormal">o</span><span class="mord mathnormal">n</span><span class="mord mathnormal">t</span><span class="mord mathnormal">h</span><span class="mord mathnormal" style="margin-right:0.01968em;">l</span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mord mathnormal" style="margin-right:0.07153em;">C</span><span class="mord mathnormal">a</span><span class="mord mathnormal">s</span><span class="mord mathnormal">h</span><span class="mord mathnormal" style="margin-right:0.01968em;">Fl</span><span class="mord mathnormal">o</span><span class="mord mathnormal">wt</span><span class="mord mathnormal">o</span><span class="mord mathnormal">a</span></span></span></span>26M Exit</a></td><td>34:20</td></tr><tr><td>9</td><td>2024-05-14</td><td><a href="../episodes/09-why-someone-worth-120m-cut-themselves-off-from-making-more" class="internal alias" data-slug="episodes/09-why-someone-worth-120m-cut-themselves-off-from-making-more">Why Someone Worth $120M Cut Themselves Off From Making More Money</a></td><td>37:51</td></tr><tr><td>9</td><td>2024-05-09</td><td><a href="../episodes/09-transparent-personal-finances-of-100-millionaires" class="internal alias" data-slug="episodes/09-transparent-personal-finances-of-100-millionaires">Transparent Personal Finances of 100 Millionaires</a></td><td>4:16</td></tr><tr><td>8</td><td>2024-05-07</td><td><a href="../episodes/08-the-personal-finances-of-a-200myear-ecom-business-owner-and" class="internal alias" data-slug="episodes/08-the-personal-finances-of-a-200myear-ecom-business-owner-and">year Ecom Business Owner (and why he’s giving away his money)</a></td><td>44:50</td></tr><tr><td>7</td><td>2024-04-30</td><td><a href="../episodes/07-born-a-billionaire-how-to-avoid-wealth-robbing-your-kids-of" class="internal alias" data-slug="episodes/07-born-a-billionaire-how-to-avoid-wealth-robbing-your-kids-of">Born a Billionaire: How to Avoid Wealth Robbing Your Kids of Purposeful Lives</a></td><td>43:46</td></tr><tr><td>6</td><td>2024-04-23</td><td><a href="../episodes/06-illiquid-assets-and-over-investing-in-yourself" class="internal alias" data-slug="episodes/06-illiquid-assets-and-over-investing-in-yourself">Illiquid Assets and Over-investing in Yourself</a></td><td>34:35</td></tr><tr><td>5</td><td>2024-04-16</td><td><a href="../episodes/05-is-a-24000-sq-ft-home-worth-it" class="internal alias" data-slug="episodes/05-is-a-24000-sq-ft-home-worth-it">Is a 24,000 sq ft Home Worth It?</a></td><td>35:29</td></tr><tr><td>4</td><td>2024-04-09</td><td><a href="../episodes/04-the-realities-of-retiring-early" class="internal alias" data-slug="episodes/04-the-realities-of-retiring-early">The Realities of Retiring Early</a></td><td>39:13</td></tr><tr><td>3</td><td>2024-04-02</td><td><a href="../episodes/03-why-someone-worth-150m-liquid-only-spends-5k-monthly" class="internal" data-slug="episodes/03-why-someone-worth-150m-liquid-only-spends-5k-monthly">Why Someone Worth <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">150</span><span class="mord mathnormal" style="margin-right:0.10903em;">M</span><span class="mord mathnormal">L</span><span class="mord mathnormal">i</span><span class="mord mathnormal" style="margin-right:0.03588em;">q</span><span class="mord mathnormal">u</span><span class="mord mathnormal">i</span><span class="mord mathnormal">d</span><span class="mord mathnormal" style="margin-right:0.02778em;">O</span><span class="mord mathnormal">n</span><span class="mord mathnormal" style="margin-right:0.01968em;">l</span><span class="mord mathnormal" style="margin-right:0.03588em;">y</span><span class="mord mathnormal">Sp</span><span class="mord mathnormal">e</span><span class="mord mathnormal">n</span><span class="mord mathnormal">d</span><span class="mord mathnormal">s</span></span></span></span>5K Monthly</a></td><td>42:19</td></tr><tr><td>2</td><td>2024-03-26</td><td><a href="../episodes/02-how-neil-patel-spends-200k-a-month" class="internal alias" data-slug="episodes/02-how-neil-patel-spends-200k-a-month">How Neil Patel Spends $200K a Month</a></td><td>31:13</td></tr><tr><td>1</td><td>2024-01-16</td><td><a href="../episodes/01-how-much-money-ankur-nagpal-needs-to-be-happy-for-life" class="internal alias" data-slug="episodes/01-how-much-money-ankur-nagpal-needs-to-be-happy-for-life">How much money Ankur Nagpal needs to be happy for life</a></td><td>28:41</td></tr></tbody></table></div></article><div class="page-listing"><p>84 items under this folder.</p><div><ul class="section-ul"><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-12-30T08:00:00.000Z">Dec 30, 2025</time></p><div class="desc"><h3><a href="../episodes/85-five-founders-same-exit-value-wildly-different-payouts" class="internal">Five Founders, Same Exit Value – Wildly Different Payouts</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-12-23T08:00:00.000Z">Dec 23, 2025</time></p><div class="desc"><h3><a href="../episodes/84-these-5-traits-predict-founder-success" class="internal">These 5 Traits Predict Founder Success</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-12-16T08:00:00.000Z">Dec 16, 2025</time></p><div class="desc"><h3><a href="../episodes/83-weird-side-bets-that-made-founders-millions" class="internal">Weird Side Bets That Made Founders Millions</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-12-09T08:00:00.000Z">Dec 09, 2025</time></p><div class="desc"><h3><a href="../episodes/82-5-luxury-purchases-that-are-actually-worth-it" class="internal">5 Luxury Purchases That Are Actually Worth It</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-12-02T08:00:00.000Z">Dec 02, 2025</time></p><div class="desc"><h3><a href="../episodes/81-why-some-founders-dont-pay-themselves" class="internal">Why Some Founders Don’t Pay Themselves</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-11-25T08:00:00.000Z">Nov 25, 2025</time></p><div class="desc"><h3><a href="../episodes/80-youre-not-a-successful-founder-until-you-do-this" class="internal">You’re Not a Successful Founder Until You Do This</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-11-18T08:00:00.000Z">Nov 18, 2025</time></p><div class="desc"><h3><a href="../episodes/79-i-built-a-9m-company-and-got-nothing" class="internal">I Built a $9M Company And Got Nothing</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-11-11T08:00:00.000Z">Nov 11, 2025</time></p><div class="desc"><h3><a href="../episodes/78-he-built-a-20m-brand-without-a-media-background" class="internal">He Built a $20M Brand Without a Media Background</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-11-04T08:00:00.000Z">Nov 04, 2025</time></p><div class="desc"><h3><a href="../episodes/77-the-founder-exit-report-what-happens-when-you-sell-a-company" class="internal">The Founder Exit Report: What Happens When You Sell a Company?</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-10-28T07:00:00.000Z">Oct 28, 2025</time></p><div class="desc"><h3><a href="../episodes/76-what-no-one-tells-you-about-scaling-fast" class="internal">What No One Tells You About Scaling Fast</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-10-21T07:00:00.000Z">Oct 21, 2025</time></p><div class="desc"><h3><a href="../episodes/75-40-restaurants-in-5-years-the-blueprint-behind-a-100m-sushi" class="internal">40 Restaurants in 5 Years: The Blueprint Behind a $100M Sushi Empire</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-10-14T07:00:00.000Z">Oct 14, 2025</time></p><div class="desc"><h3><a href="../episodes/74-he-sold-for-200m-then-watched-the-business-implode" class="internal">He Sold for $200M – Then Watched the Business Implode</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-10-07T07:00:00.000Z">Oct 07, 2025</time></p><div class="desc"><h3><a href="../episodes/73-how-they-built-a-745m-company-together-and-stay-married" class="internal">How They Built a $745M Company Together and Stay Married</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-09-30T07:00:00.000Z">Sep 30, 2025</time></p><div class="desc"><h3><a href="../episodes/72-i-sold-my-company-for-22m-heres-why-i-bought-it-back" class="internal">I Sold My Company for $22M. Here’s Why I Bought It Back.</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-09-23T07:00:00.000Z">Sep 23, 2025</time></p><div class="desc"><h3><a href="../episodes/71-i-chose-fun-over-profit-and-i-regret-it" class="internal">I Chose Fun Over Profit…. And I Regret It</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-09-16T07:00:00.000Z">Sep 16, 2025</time></p><div class="desc"><h3><a href="../episodes/70-12-million-exit-did-he-just-get-lucky" class="internal">$12 Million Exit... Did He Just Get Lucky?</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-09-09T07:00:00.000Z">Sep 09, 2025</time></p><div class="desc"><h3><a href="../episodes/69-rajiv-khaneja-made-millions-young-then-refused-to-upgrade" class="internal">Rajiv Khaneja Made Millions Young, Then Refused to Upgrade His Lifestyle</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-09-02T07:00:00.000Z">Sep 02, 2025</time></p><div class="desc"><h3><a href="../episodes/68-why-ali-abdaal-thinks-6-figure-freedom-beats-a-9-figure-exit" class="internal">Why Ali Abdaal Thinks 6-Figure Freedom Beats a 9-Figure Exit</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-08-26T07:00:00.000Z">Aug 26, 2025</time></p><div class="desc"><h3><a href="../episodes/67-rob-townsend-the-10m-advisor-who-thinks-youre-investing-all" class="internal">Rob Townsend: The $10M Advisor Who Thinks You’re Investing All Wrong</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-08-19T07:00:00.000Z">Aug 19, 2025</time></p><div class="desc"><h3><a href="../episodes/66-the-high-end-art-market-strategy-status-and-serious-returns" class="internal">The High-End Art Market: Strategy, Status, and Serious Returns</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-08-12T07:00:00.000Z">Aug 12, 2025</time></p><div class="desc"><h3><a href="../episodes/64-this-is-how-much-alex-hormozi-is-actually-worth" class="internal">This is How Much Alex Hormozi is Actually Worth</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-08-05T07:00:00.000Z">Aug 05, 2025</time></p><div class="desc"><h3><a href="../episodes/65-a-150m-ride-private-equity-planes-a-1m-butt-tattoo" class="internal">A $150M Ride: Private Equity, Planes, &amp; a $1M Butt Tattoo</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-07-29T07:00:00.000Z">Jul 29, 2025</time></p><div class="desc"><h3><a href="../episodes/63-she-died-now-she-charges-1m-to-help-the-wealthy-find-love" class="internal">She Died. Now She Charges $1M to Help the Wealthy Find Love.</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-07-14T07:00:00.000Z">Jul 14, 2025</time></p><div class="desc"><h3><a href="../episodes/61-15-years-doing-what-i-hated-8-figure-exit-worth-it" class="internal">15 Years Doing What I Hated… 8-Figure Exit. Worth It?</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-07-08T07:00:00.000Z">Jul 08, 2025</time></p><div class="desc"><h3><a href="../episodes/60-10m-net-worth-25m-cashflow-no-plans-to-exit" class="internal">$10M Net Worth. $2.5M Cashflow. No Plans to Exit.</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-07-01T07:00:00.000Z">Jul 01, 2025</time></p><div class="desc"><h3><a href="../episodes/59-10m-vs-100m-the-difference-between-being-rich-and-really" class="internal">$10M vs $100M: The Difference Between Being Rich and Really Rich</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-06-24T07:00:00.000Z">Jun 24, 2025</time></p><div class="desc"><h3><a href="../episodes/58-re-up-im-worth-500m-heres-what-i-regret-and-dont-spending" class="internal">Re-Up: I’m Worth ~ $500m. Here’s What I Regret (And Don’t) Spending On with Andrew Wilkinson</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-06-17T07:00:00.000Z">Jun 17, 2025</time></p><div class="desc"><h3><a href="../episodes/57-i-let-go-of-the-hustle-embraced-feminine-leadership-built" class="internal">I Let Go of the Hustle. Embraced Feminine Leadership. Built $10M.</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-06-10T07:00:00.000Z">Jun 10, 2025</time></p><div class="desc"><h3><a href="../episodes/56-how-much-does-it-really-cost-to-fly-private" class="internal">How Much Does It Really Cost to Fly Private?</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-06-03T07:00:00.000Z">Jun 03, 2025</time></p><div class="desc"><h3><a href="../episodes/55-60m-exit-25-deals-and-why-angel-investing-isnt-for-most" class="internal">$60M Exit, 25+ Deals, and Why Angel Investing Isn’t For Most | Auren Hoffman</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-05-27T07:00:00.000Z">May 27, 2025</time></p><div class="desc"><h3><a href="../episodes/54-how-nick-huber-stays-humble-with-a-50m-net-worth-and-25k" class="internal">How Nick Huber Stays Humble with a $50m Net Worth and 25k Burn</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-05-20T07:00:00.000Z">May 20, 2025</time></p><div class="desc"><h3><a href="../episodes/53-100m-exit-then-i-failed-why-70-of-second-time-founders-do" class="internal">+$100M Exit, Then I Failed. Why 70% of Second-Time Founders Do Too.</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-05-13T07:00:00.000Z">May 13, 2025</time></p><div class="desc"><h3><a href="../episodes/52-my-70m-exit-collapsed-days-before-signing" class="internal">My $70M Exit Collapsed Days Before Signing</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-05-06T07:00:00.000Z">May 06, 2025</time></p><div class="desc"><h3><a href="../episodes/51-100k-buy-in-160m-exit-then-40kmonth-on-living-the-dream" class="internal">$100K Buy-In. $160M Exit. Then $40K/Month on ‘Living the Dream’... Almost.</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-04-29T07:00:00.000Z">Apr 29, 2025</time></p><div class="desc"><h3><a href="../episodes/50-100m-lifestyle-billionaire-family-the-call-that-changed" class="internal">$100M Lifestyle, Billionaire Family — The Call That Changed Everything | Alex Peykoff</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-04-22T07:00:00.000Z">Apr 22, 2025</time></p><div class="desc"><h3><a href="../episodes/49-10m-and-total-freedom-i-left-the-family-empire-to-build-my" class="internal">$10M and Total Freedom, I Left the Family Empire to Build My Own</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-04-15T07:00:00.000Z">Apr 15, 2025</time></p><div class="desc"><h3><a href="../episodes/48-13m-but-zero-cash-why-net-worth-is-a-lie" class="internal">$13M But Zero Cash: Why Net Worth Is a Lie</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-04-08T07:00:00.000Z">Apr 08, 2025</time></p><div class="desc"><h3><a href="../episodes/47-i-asked-100-millionaires-if-money-makes-you-happy" class="internal">I Asked 100+ Millionaires If Money Makes You Happy</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-04-01T07:00:00.000Z">Apr 01, 2025</time></p><div class="desc"><h3><a href="../episodes/46-32m-exit-left-the-us-built-a-15kmonth-life-in-japan" class="internal">$32M Exit: Left the U.S., Built a $15K/Month Life in Japan</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-03-25T07:00:00.000Z">Mar 25, 2025</time></p><div class="desc"><h3><a href="../episodes/45-im-worth-50m-and-have-no-idea-what-to-do-with-my-life" class="internal">I'm worth $50m and Have No Idea What To Do With My Life</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-03-18T07:00:00.000Z">Mar 18, 2025</time></p><div class="desc"><h3><a href="../episodes/44-inside-the-30m-exit-of-a-socialist-buddhist" class="internal">Inside the $30M Exit of a Socialist Buddhist</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-03-11T07:00:00.000Z">Mar 11, 2025</time></p><div class="desc"><h3><a href="../episodes/43-i-sold-for-100m-and-now-i-spend-1myear" class="internal">I Sold for $100M and Now I Spend $1M/Year</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-03-04T08:00:00.000Z">Mar 04, 2025</time></p><div class="desc"><h3><a href="../episodes/42-how-tommy-mello-became-a-billionaire-painting-garage-doors" class="internal">How Tommy Mello Became a Billionaire Painting Garage Doors (And How He Shares the Wealth)</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-02-25T08:00:00.000Z">Feb 25, 2025</time></p><div class="desc"><h3><a href="../episodes/41-i-fast-forwarded-my-life-10-years-how-geo-arbitrage-3xd-my" class="internal">&quot;I Fast-Forwarded My Life 10 Years”: How Geo-Arbitrage 3X’d My Wealth and Changed My Life</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-02-18T08:00:00.000Z">Feb 18, 2025</time></p><div class="desc"><h3><a href="../episodes/40-how-comic-books-are-making-me-richer-with-rob-walling" class="internal">How Comic Books Are Making Me Richer with Rob Walling</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-02-11T08:00:00.000Z">Feb 11, 2025</time></p><div class="desc"><h3><a href="../episodes/39-from-startup-to-40m-exit-and-were-still-just-brothers" class="internal">From Startup to $40M Exit – And We’re Still Just Brothers</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-02-04T08:00:00.000Z">Feb 04, 2025</time></p><div class="desc"><h3><a href="../episodes/38-elon-musks-acquisition-made-me-50m-but-fatherhood-redefined" class="internal">Elon Musk's Acquisition Made Me $50M, But Fatherhood Redefined My Life</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-01-28T08:00:00.000Z">Jan 28, 2025</time></p><div class="desc"><h3><a href="../episodes/37-500m-and-still-asking-whats-next-peter-wokwiczs-guide-to" class="internal">$500M and Still Asking &quot;What’s Next?&quot;: Peter Wokwicz’s Guide to Curiosity-Driven Success</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-01-21T08:00:00.000Z">Jan 21, 2025</time></p><div class="desc"><h3><a href="../episodes/36-miniwise-why-checking-your-portfolio-every-day-might-be" class="internal">MiniWise: Why Checking Your Portfolio Every Day Might Be Ruining Your Life</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-01-14T08:00:00.000Z">Jan 14, 2025</time></p><div class="desc"><h3><a href="../episodes/35-the-300-million-exit-thats-funding-humanitys-future-with" class="internal">The $300 Million Exit That’s Funding Humanity’s Future with Bryan Johnson</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2025-01-07T08:00:00.000Z">Jan 07, 2025</time></p><div class="desc"><h3><a href="../episodes/34-when-the-numbers-define-you-life-after-a-50m-exit" class="internal">When the Numbers Define You: Life After a $50M Exit</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-12-31T08:00:00.000Z">Dec 31, 2024</time></p><div class="desc"><h3><a href="../episodes/33-is-a-24000-sq-ft-home-worth-it" class="internal">Is a 24,000 sq ft Home Worth It?</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-12-24T08:00:00.000Z">Dec 24, 2024</time></p><div class="desc"><h3><a href="../episodes/32-how-neil-patel-spends-200k-a-month" class="internal">How Neil Patel Spends $200K a Month</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-12-17T08:00:00.000Z">Dec 17, 2024</time></p><div class="desc"><h3><a href="../episodes/31-1b-and-counting-steve-houghtons-five-pillars-for-living-a" class="internal">$1B and Counting: Steve Houghton’s Five Pillars for Living a Truly Wealthy Life</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-12-10T08:00:00.000Z">Dec 10, 2024</time></p><div class="desc"><h3><a href="../episodes/30-re-run-why-someone-worth-150m-liquid-only-spends-5k-monthly" class="internal">Re-Run: Why Someone Worth $150M Liquid Only Spends $5K Monthly</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-12-04T08:00:00.000Z">Dec 04, 2024</time></p><div class="desc"><h3><a href="../episodes/29-a-25b-exit-and-the-risks-nobody-talks-about" class="internal">A $2.5B Exit and The Risks Nobody Talks About</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-11-26T08:00:00.000Z">Nov 26, 2024</time></p><div class="desc"><h3><a href="../episodes/28-sold-for-80-million-then-hit-rock-bottom" class="internal">Sold For $80 Million - Then Hit Rock Bottom</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-11-19T08:00:00.000Z">Nov 19, 2024</time></p><div class="desc"><h3><a href="../episodes/27-7-million-at-18-to-112-million-in-assets-how-jacob-turner" class="internal">$7 Million at 18 to $112 Million in Assets: How Jacob Turner Built a Business After the MLB</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-10-29T07:00:00.000Z">Oct 29, 2024</time></p><div class="desc"><h3><a href="../episodes/26-top-money-and-life-secrets-from-25-millionaires-what-you" class="internal">Top Money and Life Secrets from 25 Millionaires: What You Should REALLY Know</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-10-15T07:00:00.000Z">Oct 15, 2024</time></p><div class="desc"><h3><a href="../episodes/24-100m-net-worth-5m-income-how-i-used-money-to-handle-a" class="internal">$100M Net Worth, $5M Income: How I used money to handle a cancer diagnosis</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-10-08T07:00:00.000Z">Oct 08, 2024</time></p><div class="desc"><h3><a href="../episodes/23-im-worth-about-3-billion-what-happens-when-you-dont-sell" class="internal">“I’m worth about $3 billion” What Happens When You DON’T Sell Your Business</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-10-01T07:00:00.000Z">Oct 01, 2024</time></p><div class="desc"><h3><a href="../episodes/22-i-thought-i-had-the-midas-touch-how-an-80m-success-led-to-a" class="internal">&quot;I Thought I Had the Midas Touch&quot;: How an $80M Success Led to a Major Failure</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-09-24T07:00:00.000Z">Sep 24, 2024</time></p><div class="desc"><h3><a href="../episodes/21-how-i-quit-the-hustle-to-enjoy-life-getting-off-the" class="internal">&quot;How I quit the hustle to enjoy life”: Getting Off the Treadmill with a $15m Net Worth</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-09-17T07:00:00.000Z">Sep 17, 2024</time></p><div class="desc"><h3><a href="../episodes/20-what-its-like-to-be-worth-50m-in-a-2400-person-town" class="internal">What It’s Like to be Worth $50M in a 2400 Person Town</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-09-10T07:00:00.000Z">Sep 10, 2024</time></p><div class="desc"><h3><a href="../episodes/19-i-didnt-have-any-idea-what-i-was-spending-nearly-burning" class="internal">&quot;I didn't have any idea what I was spending:&quot; Nearly Burning Through a $13M Exit</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-08-20T07:00:00.000Z">Aug 20, 2024</time></p><div class="desc"><h3><a href="../episodes/18-how-to-not-ruin-your-kids-with-your-wealth-ft-dr-becky" class="internal">How to Not Ruin Your Kids with Your Wealth ft. Dr. Becky</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-08-13T07:00:00.000Z">Aug 13, 2024</time></p><div class="desc"><h3><a href="../episodes/17-what-its-like-to-lose-95-of-your-net-worth-overnight" class="internal">What It’s Like to Lose 95% of Your Net Worth Overnight</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-08-06T07:00:00.000Z">Aug 06, 2024</time></p><div class="desc"><h3><a href="../episodes/16-when-do-you-tell-your-date-youre-rich" class="internal">When Do You Tell Your Date You're Rich?</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-07-30T07:00:00.000Z">Jul 30, 2024</time></p><div class="desc"><h3><a href="../episodes/15-be-careful-who-you-choose-to-spend-the-rest-of-your-money" class="internal">Be Careful Who You Choose to Spend the Rest of Your Money With</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-07-23T07:00:00.000Z">Jul 23, 2024</time></p><div class="desc"><h3><a href="../episodes/14-how-much-money-ankur-nagpal-needs-to-be-happy-for-life" class="internal">How Much Money Ankur Nagpal Needs to be Happy for Life</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-07-16T07:00:00.000Z">Jul 16, 2024</time></p><div class="desc"><h3><a href="../episodes/13-from-175k-to-over-100m-anne-mahlums-journey-of-all-in-bets" class="internal">From $175K to Over $100M: Anne Mahlum’s Journey of All-In Bets and Astonishing Success</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-07-09T07:00:00.000Z">Jul 09, 2024</time></p><div class="desc"><h3><a href="../episodes/12-its-easy-to-spend-but-hard-to-spend-well" class="internal">It’s Easy to Spend but Hard to Spend Well</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-07-02T07:00:00.000Z">Jul 02, 2024</time></p><div class="desc"><h3><a href="../episodes/11-what-are-you-willing-to-sacrifice-to-be-wealthy-with-scott" class="internal">What Are You Willing to Sacrifice to be Wealthy? with Scott Galloway</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-06-25T07:00:00.000Z">Jun 25, 2024</time></p><div class="desc"><h3><a href="../episodes/10-from-500k-personal-monthly-cash-flow-to-a-26m-exit" class="internal">From $500K Personal Monthly Cash Flow to a $26M Exit</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-05-14T07:00:00.000Z">May 14, 2024</time></p><div class="desc"><h3><a href="../episodes/09-why-someone-worth-120m-cut-themselves-off-from-making-more" class="internal">Why Someone Worth $120M Cut Themselves Off From Making More Money</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-05-09T07:00:00.000Z">May 09, 2024</time></p><div class="desc"><h3><a href="../episodes/09-transparent-personal-finances-of-100-millionaires" class="internal">Transparent Personal Finances of 100 Millionaires</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-05-07T07:00:00.000Z">May 07, 2024</time></p><div class="desc"><h3><a href="../episodes/08-the-personal-finances-of-a-200myear-ecom-business-owner-and" class="internal">The Personal Finances of a $200M/year Ecom Business Owner (and why he’s giving away his money)</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-04-30T07:00:00.000Z">Apr 30, 2024</time></p><div class="desc"><h3><a href="../episodes/07-born-a-billionaire-how-to-avoid-wealth-robbing-your-kids-of" class="internal">Born a Billionaire: How to Avoid Wealth Robbing Your Kids of Purposeful Lives</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-04-23T07:00:00.000Z">Apr 23, 2024</time></p><div class="desc"><h3><a href="../episodes/06-illiquid-assets-and-over-investing-in-yourself" class="internal">Illiquid Assets and Over-investing in Yourself</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-04-16T07:00:00.000Z">Apr 16, 2024</time></p><div class="desc"><h3><a href="../episodes/05-is-a-24000-sq-ft-home-worth-it" class="internal">Is a 24,000 sq ft Home Worth It?</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-04-09T07:00:00.000Z">Apr 09, 2024</time></p><div class="desc"><h3><a href="../episodes/04-the-realities-of-retiring-early" class="internal">The Realities of Retiring Early</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-04-02T07:00:00.000Z">Apr 02, 2024</time></p><div class="desc"><h3><a href="../episodes/03-why-someone-worth-150m-liquid-only-spends-5k-monthly" class="internal">Why Someone Worth $150M Liquid Only Spends $5K Monthly</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-03-26T07:00:00.000Z">Mar 26, 2024</time></p><div class="desc"><h3><a href="../episodes/02-how-neil-patel-spends-200k-a-month" class="internal">How Neil Patel Spends $200K a Month</a></h3></div><ul class="tags"></ul></div></li><li class="section-li"><div class="section"><p class="meta"><time datetime="2024-01-16T08:00:00.000Z">Jan 16, 2024</time></p><div class="desc"><h3><a href="../episodes/01-how-much-money-ankur-nagpal-needs-to-be-happy-for-life" class="internal">How much money Ankur Nagpal needs to be happy for life</a></h3></div><ul class="tags"></ul></div></li></ul></div></div></div><hr/><div class="page-footer"><script>
+(function() {
+  const WIKI = "moneywise";
+  const API_URL = "https://api-production-4224.up.railway.app";
+
+  const THINKING_PHRASES = [
+    "Consulting the archives...",
+    "Searching transcripts...",
+    "Cross-referencing sources...",
+    "Pondering the question...",
+    "Evaluating the evidence...",
+    "Synthesizing insights...",
+  ];
+
+  const styles = `
+    #wiki-chat-widget {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 9999;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+    #wiki-chat-toggle {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: var(--secondary, #2563eb);
+      color: white;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.2s;
+    }
+    #wiki-chat-toggle:hover { transform: scale(1.05); }
+    #wiki-chat-toggle svg { width: 26px; height: 26px; }
+    #wiki-chat-panel {
+      display: none;
+      position: absolute;
+      bottom: 65px;
+      right: 0;
+      width: 360px;
+      max-height: 480px;
+      background: var(--light, white);
+      border-radius: 12px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+      overflow: hidden;
+      flex-direction: column;
+    }
+    #wiki-chat-panel.open { display: flex; }
+    #wiki-chat-header {
+      background: var(--secondary, #2563eb);
+      color: white;
+      padding: 14px 16px;
+      font-weight: 600;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    #wiki-chat-close {
+      background: none;
+      border: none;
+      color: white;
+      cursor: pointer;
+      font-size: 20px;
+    }
+    #wiki-chat-messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 14px;
+      max-height: 280px;
+      background: var(--lightgray, #f9fafb);
+    }
+    .wiki-chat-message {
+      margin-bottom: 10px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      max-width: 90%;
+      line-height: 1.5;
+      font-size: 13px;
+    }
+    .wiki-chat-message.user {
+      background: var(--secondary, #2563eb);
+      color: white;
+      margin-left: auto;
+    }
+    .wiki-chat-message.bot {
+      background: var(--light, white);
+      border: 1px solid var(--gray, #e5e7eb);
+      color: var(--dark, #333);
+    }
+    .wiki-chat-message.bot p { margin: 0 0 8px 0; }
+    .wiki-chat-message.bot p:last-child { margin-bottom: 0; }
+    .wiki-chat-thinking { color: var(--gray, #6b7280); font-style: italic; }
+    #wiki-chat-input-area {
+      padding: 12px;
+      border-top: 1px solid var(--gray, #e5e7eb);
+      background: var(--light, white);
+    }
+    #wiki-chat-email-gate { text-align: center; padding: 16px; }
+    #wiki-chat-email-gate input {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid var(--gray, #d1d5db);
+      border-radius: 6px;
+      margin-bottom: 10px;
+      font-size: 14px;
+    }
+    #wiki-chat-email-gate button, #wiki-chat-send {
+      padding: 10px 16px;
+      background: var(--secondary, #2563eb);
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 500;
+    }
+    #wiki-chat-email-gate button:disabled, #wiki-chat-send:disabled {
+      background: var(--gray, #9ca3af);
+      cursor: not-allowed;
+    }
+    #wiki-chat-form { display: flex; gap: 8px; }
+    #wiki-chat-input {
+      flex: 1;
+      padding: 10px;
+      border: 1px solid var(--gray, #d1d5db);
+      border-radius: 6px;
+      font-size: 14px;
+    }
+  `;
+
+  function createWidget() {
+    const widget = document.createElement('div');
+    widget.id = 'wiki-chat-widget';
+    widget.innerHTML = `
+      <style>${styles}</style>
+      <button id="wiki-chat-toggle" aria-label="Open chat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+        </svg>
+      </button>
+      <div id="wiki-chat-panel">
+        <div id="wiki-chat-header">
+          <span>Ask the Archive</span>
+          <button id="wiki-chat-close">&times;</button>
+        </div>
+        <div id="wiki-chat-messages"></div>
+        <div id="wiki-chat-input-area">
+          <div id="wiki-chat-email-gate">
+            <p style="margin-bottom:12px;color:var(--dark,#374151);">Enter your email to start chatting</p>
+            <input type="email" id="wiki-chat-email" placeholder="you@example.com" />
+            <button id="wiki-chat-email-submit" style="width:100%;" disabled>Continue</button>
+          </div>
+          <form id="wiki-chat-form" style="display:none;">
+            <input type="text" id="wiki-chat-input" placeholder="Ask a question..." />
+            <button type="submit" id="wiki-chat-send">Send</button>
+          </form>
+        </div>
+      </div>
+    `;
+    document.body.appendChild(widget);
+    initWidget();
+  }
+
+  function initWidget() {
+    const toggle = document.getElementById('wiki-chat-toggle');
+    const panel = document.getElementById('wiki-chat-panel');
+    const closeBtn = document.getElementById('wiki-chat-close');
+    const emailGate = document.getElementById('wiki-chat-email-gate');
+    const emailInput = document.getElementById('wiki-chat-email');
+    const emailSubmit = document.getElementById('wiki-chat-email-submit');
+    const chatForm = document.getElementById('wiki-chat-form');
+    const chatInput = document.getElementById('wiki-chat-input');
+    const messages = document.getElementById('wiki-chat-messages');
+
+    let userEmail = localStorage.getItem('wiki_chat_email');
+    let isLoading = false;
+
+    if (userEmail) {
+      emailGate.style.display = 'none';
+      chatForm.style.display = 'flex';
+    }
+
+    toggle.addEventListener('click', () => {
+      panel.classList.toggle('open');
+      if (panel.classList.contains('open')) {
+        (userEmail ? chatInput : emailInput).focus();
+      }
+    });
+
+    closeBtn.addEventListener('click', () => panel.classList.remove('open'));
+
+    emailInput.addEventListener('input', () => {
+      emailSubmit.disabled = !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailInput.value);
+    });
+
+    emailSubmit.addEventListener('click', async () => {
+      userEmail = emailInput.value.toLowerCase();
+      localStorage.setItem('wiki_chat_email', userEmail);
+      try {
+        await fetch(API_URL + '/register', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email: userEmail }),
+        });
+      } catch (e) {}
+      emailGate.style.display = 'none';
+      chatForm.style.display = 'flex';
+      chatInput.focus();
+      addMessage('bot', "Hi! Ask me anything about the archive.");
+    });
+
+    chatForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const query = chatInput.value.trim();
+      if (!query || isLoading) return;
+      addMessage('user', query);
+      chatInput.value = '';
+      isLoading = true;
+      let phraseIdx = 0;
+      const thinkingMsg = addMessage('bot', THINKING_PHRASES[0], 'wiki-chat-thinking');
+      const interval = setInterval(() => {
+        phraseIdx = (phraseIdx + 1) % THINKING_PHRASES.length;
+        thinkingMsg.textContent = THINKING_PHRASES[phraseIdx];
+      }, 2000);
+      try {
+        const res = await fetch(API_URL + '/chat', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'X-User-Email': userEmail },
+          body: JSON.stringify({ wiki: WIKI, query, limit: 8 }),
+        });
+        const data = await res.json();
+        thinkingMsg.remove();
+        if (res.ok) {
+          let html = formatMd(data.answer);
+          if (data.sources?.length) {
+            html += '<div style="margin-top:8px;padding-top:8px;border-top:1px solid var(--gray,#e5e7eb);font-size:11px;color:var(--gray,#6b7280);"><strong>Sources:</strong> ' +
+              data.sources.slice(0,3).map(s => s.title).join(', ') + '</div>';
+          }
+          addMessage('bot', html, null, true);
+        } else {
+          addMessage('bot', 'Error: ' + (data.detail || 'Request failed'));
+        }
+      } catch (err) {
+        thinkingMsg.remove();
+        addMessage('bot', 'Error: ' + err.message);
+      } finally {
+        clearInterval(interval);
+        isLoading = false;
+      }
+    });
+
+    function addMessage(type, content, extraClass, isHtml) {
+      const msg = document.createElement('div');
+      msg.className = 'wiki-chat-message ' + type + (extraClass ? ' ' + extraClass : '');
+      if (isHtml) msg.innerHTML = content;
+      else msg.textContent = content;
+      messages.appendChild(msg);
+      messages.scrollTop = messages.scrollHeight;
+      return msg;
+    }
+
+    function formatMd(text) {
+      return text
+        .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+        .replace(/\*(.+?)\*/g, '<em>$1</em>')
+        .replace(/\n\n/g, '</p><p>')
+        .replace(/\n/g, '<br>')
+        .replace(/^/, '<p>').replace(/$/, '</p>');
+    }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', createWidget);
+  } else {
+    createWidget();
+  }
+})();
+</script></div></div><div class="right sidebar"></div><footer class><p>Created with <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a> © 2026</p><ul><li><a href="/about">About MoneyWise</a></li><li><a href="https://www.joinhampton.com">Hampton</a></li></ul></footer></div></div></body><script type="application/javascript" data-persist="true">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module" data-persist="true">function E(a,e){if(!a)return;function t(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function n(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}a?.addEventListener("click",t),window.addCleanup(()=>a?.removeEventListener("click",t)),document.addEventListener("keydown",n),window.addCleanup(()=>document.removeEventListener("keydown",n))}function f(a){for(;a.firstChild;)a.removeChild(a.firstChild)}var m=class{constructor(e,t){this.container=e;this.content=t;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),t=this.onMouseMove.bind(this),n=this.onMouseUp.bind(this),o=this.onTouchStart.bind(this),r=this.onTouchMove.bind(this),i=this.onTouchEnd.bind(this),s=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",t),document.addEventListener("mouseup",n),this.container.addEventListener("touchstart",o,{passive:!1}),document.addEventListener("touchmove",r,{passive:!1}),document.addEventListener("touchend",i),window.addEventListener("resize",s),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",t),()=>document.removeEventListener("mouseup",n),()=>this.container.removeEventListener("touchstart",o),()=>document.removeEventListener("touchmove",r),()=>document.removeEventListener("touchend",i),()=>window.removeEventListener("resize",s))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let t=this.createButton("+",()=>this.zoom(.1)),n=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(n),e.appendChild(o),e.appendChild(t),this.container.appendChild(e)}createButton(e,t){let n=document.createElement("button");return n.textContent=e,n.className="mermaid-control-button",n.addEventListener("click",t),window.addCleanup(()=>n.removeEventListener("click",t)),n}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}onTouchStart(e){if(e.touches.length!==1)return;this.isDragging=!0;let t=e.touches[0];this.startPan={x:t.clientX-this.currentPan.x,y:t.clientY-this.currentPan.y}}onTouchMove(e){if(!this.isDragging||e.touches.length!==1)return;e.preventDefault();let t=e.touches[0];this.currentPan={x:t.clientX-this.startPan.x,y:t.clientY-this.startPan.y},this.updateTransform()}onTouchEnd(){this.isDragging=!1}zoom(e){let t=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),n=this.content.getBoundingClientRect(),o=n.width/2,r=n.height/2,i=t-this.scale;this.currentPan.x-=o*i,this.currentPan.y-=r*i,this.scale=t,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){let t=this.content.querySelector("svg").getBoundingClientRect(),n=t.width/this.scale,o=t.height/this.scale;this.scale=1,this.currentPan={x:(this.container.clientWidth-n)/2,y:(this.container.clientHeight-o)/2},this.updateTransform()}},T=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],y;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;y||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let t=y.default,n=new WeakMap;for(let r of e)n.set(r,r.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let c=n.get(s);c&&(s.innerHTML=c)}let r=T.reduce((s,c)=>(s[c]=window.getComputedStyle(document.documentElement).getPropertyValue(c),s),{}),i=document.documentElement.getAttribute("saved-theme")==="dark";t.initialize({startOnLoad:!1,securityLevel:"loose",theme:i?"dark":"base",themeVariables:{fontFamily:r["--codeFont"],primaryColor:r["--light"],primaryTextColor:r["--darkgray"],primaryBorderColor:r["--tertiary"],lineColor:r["--darkgray"],secondaryColor:r["--secondary"],tertiaryColor:r["--tertiary"],clusterBkg:r["--light"],edgeLabelBackground:r["--highlight"]}}),await t.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let r=0;r<e.length;r++){let v=function(){let g=l.querySelector("#mermaid-space"),h=l.querySelector(".mermaid-content");if(!h)return;f(h);let w=i.querySelector("svg").cloneNode(!0);h.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new m(g,h)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},i=e[r],s=i.parentElement,c=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(c),L=c.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),E(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript" data-persist="true"></script><script src="../postscript.js" type="module" data-persist="true"></script></html>
