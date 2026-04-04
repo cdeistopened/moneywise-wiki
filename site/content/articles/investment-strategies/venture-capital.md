@@ -29,7 +29,7 @@ Anastasia Koroleva sold her company for nine figures and tried to become an inve
 
 The problem is structural. Operators want control. They see a struggling portfolio company and want to fix it. They see a promising pivot and want to push for it. They see a weak founder and want to replace them. But fund investing is passive by design. You write the check, you take the board seat, you wait. For seven to ten years. The illiquidity alone is brutal for founders whose entire net worth is already locked up in illiquid assets from their exit.
 
-Alex Hormozi, worth over $200 million, allocates five to seven percent to venture and private equity. But he does not invest in funds. He buys whole companies through Acquisition.com. "I want control," he says. The man knows himself well enough to avoid the passive investor trap. He would rather own five percent of a fund's returns plus the headache of LP meetings and capital calls. He would rather own one hundred percent of a smaller outcome plus the ability to actually run things.
+[[alex-hormozi|Alex Hormozi]], worth over $200 million, allocates five to seven percent to venture and private equity. But he does not invest in funds. He buys whole companies through Acquisition.com. "I want control," he says. The man knows himself well enough to avoid the passive investor trap. He would rather own five percent of a fund's returns plus the headache of LP meetings and capital calls. He would rather own one hundred percent of a smaller outcome plus the ability to actually run things.
 
 The Hampton data shows this pattern at scale. As wealth grows from $30 million to $100 million, the allocation to venture funds ticks up slightly, then flatlines. It never exceeds five percent. Compare this to [[public-markets]], which claim twenty to thirty percent of wealthy founder portfolios. The message is clear. Founders trust liquid, diversified equity over illiquid, concentrated bets. They have already lived the concentrated bet. They know what it costs.
 
@@ -62,7 +62,7 @@ The founders who accept this early save themselves years of mediocre returns and
 - [[60m-exit-25-deals|$60M Exit, 25+ Deals]] — Auren Hoffman on running Flex Capital vs. personal portfolio allocation
 - [[hampton-wealth-report|Hampton Wealth Report]] — $100M+ founder allocation data showing 0% angels, 3% VC
 - [[100m-exit-then-i-failed|$100M Exit, Then I Failed]] — Anastasia Koroleva on post-exit investing regrets
-- [[weird-side-bets-that-made-founders-millions|Weird Side Bets That Made Founders Millions]] — Alex Hormozi's acquisition strategy vs. fund investing
+- [[weird-side-bets-that-made-founders-millions|Weird Side Bets That Made Founders Millions]] — [[alex-hormozi|Alex Hormozi]]'s acquisition strategy vs. fund investing
 
 ## See Also
 

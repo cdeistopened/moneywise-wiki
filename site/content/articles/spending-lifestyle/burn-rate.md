@@ -25,7 +25,7 @@ When Jay Berard, who built his net worth to $10 million through a financial serv
 
 This is not unusual. It is the norm.
 
-Neil Patel, whose net worth exceeds $100 million from building multiple successful marketing companies, was asked in [[how-neil-patel-spends-200k-a-month|this episode]] if he budgets. "No," he said simply. "I'm still saving by far the majority of my income." Later in the conversation, almost as an aside, he mentioned: "I didn't realize I spent $35,000 on bedsheets."
+[[neil-patel|Neil Patel]], whose net worth exceeds $100 million from building multiple successful marketing companies, was asked in [[how-neil-patel-spends-200k-a-month|this episode]] if he budgets. "No," he said simply. "I'm still saving by far the majority of my income." Later in the conversation, almost as an aside, he mentioned: "I didn't realize I spent $35,000 on bedsheets."
 
 Cam, the anonymous founder whose company went public at a $1 billion valuation, leaving him with $150 million liquid, has the opposite problem. He knows his spending precisely because it is so low. Truck insurance, food, utilities for a paid-off house: $5,000 a month. If you amortize the mortgage he already paid off, it rises to $13,000. For someone worth nine figures, this is not frugality. It is statistical aberration. As he put it in [[why-someone-worth-150m-liquid-only-spends-5k-mon|this interview]]: "A lot of people would call me crazy for this."
 
@@ -49,7 +49,7 @@ The interesting thing is not that this number exists. It is that so many founder
 
 ## When Spending Becomes Identity
 
-Neil Patel's journey from $15,000 a month to $200,000 a month is instructive not because it represents typical founder behavior, but because it makes visible the mechanism that usually remains hidden.
+[[neil-patel|Neil Patel]]'s journey from $15,000 a month to $200,000 a month is instructive not because it represents typical founder behavior, but because it makes visible the mechanism that usually remains hidden.
 
 In 2014, Patel wrote a blog post about spending $15,000 a month. He was already successful—he had built and sold multiple companies—but his lifestyle matched the $10,000-to-$15,000 equilibrium. A decade later, in [[how-neil-patel-spends-200k-a-month|this episode]], his monthly burn rate had increased more than tenfold.
 

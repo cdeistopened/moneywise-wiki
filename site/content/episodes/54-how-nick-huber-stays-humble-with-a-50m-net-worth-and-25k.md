@@ -7,11 +7,11 @@ duration: "43:47"
 link: "https://share.transistor.fm/s/4961010c"
 ---
 
-He’s worth 8 figures, owns a private jet, and still tracks every dollar. Nick Huber says avoiding lifestyle creep is harder, and more important, than getting rich.
+He’s worth 8 figures, owns a private jet, and still tracks every dollar. [[nick-huber|Nick Huber]] says avoiding lifestyle creep is harder, and more important, than getting rich.
 
 ## Topics Discussed
 
-- How Nick Huber built an 8-figure net worth from sweaty startups and smart real estate plays.
+- How [[nick-huber|Nick Huber]] built an 8-figure net worth from sweaty startups and smart real estate plays.
 - Why he keeps over $2M liquid and doesn’t touch stocks.
 - His exact monthly burn (yes, including the jet) and how he keeps it under $25K.
 - The psychology behind lifestyle creep, and why he’s borderline paranoid about fixed costs.

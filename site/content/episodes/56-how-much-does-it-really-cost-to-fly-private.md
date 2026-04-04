@@ -14,7 +14,7 @@ Is flying private a waste of money, or the ultimate time hack for the ultra-weal
 - Private aviation expert Preston Holland explains the true cost of flying private, from charter to full ownership.
 - When does it make financial sense? Around $2M in income and $20M net worth.
 - Why fractional ownership is trending, even for people who can afford full planes.
-- Guests like Andrew Wilkinson, Josh Payne, and Nick Huber share how and why they fly.
+- Guests like Andrew Wilkinson, Josh Payne, and [[nick-huber|Nick Huber]] share how and why they fly.
 - The real costs: pilots, insurance, hangars, maintenance, and depreciation.
 - Who flies private most: rural founders, franchise owners, post-monetary entrepreneurs.
 - Flying yourself? FinTech founders and control freaks, take note.

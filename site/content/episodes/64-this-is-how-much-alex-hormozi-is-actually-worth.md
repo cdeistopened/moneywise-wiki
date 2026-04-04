@@ -7,7 +7,7 @@ duration: "42:54"
 link: "https://share.transistor.fm/s/61510d54"
 ---
 
-Inside Alex Hormozi’s decade-long climb from $0 to $200M+.
+Inside [[alex-hormozi|Alex Hormozi]]’s decade-long climb from $0 to $200M+.
 
 ## Topics Discussed
 

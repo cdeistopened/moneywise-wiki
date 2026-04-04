@@ -33,7 +33,7 @@ Travis, worth $50 million, took the opposite approach. He logged off his brokera
 
 Sam Parr checks his portfolio "maybe every six months." He describes his approach as "invest boring and forget it." Index funds, no individual stock picks, no day trading. The checking frequency matches the strategy. There's nothing to check. The index goes up over time. Looking at it daily doesn't change that.
 
-Then there's Anne Mahlum. She checks her portfolio daily. Not because she's anxious. Because she's active. She's worth over $100 million, allocates 33% to public equities, and claims to have outperformed the S&P by 5-6% over time. "I got into Nvidia last April," she said on [[anne-mahlum-175k-to-100m|her episode]], "and that's turned out really, really well for me." Her portfolio was up 20-plus percent since April. She picks individual stocks alongside index positions. She uses daily checking to "build tolerance" for volatility.
+Then there's [[anne-mahlum|Anne Mahlum]]. She checks her portfolio daily. Not because she's anxious. Because she's active. She's worth over $100 million, allocates 33% to public equities, and claims to have outperformed the S&P by 5-6% over time. "I got into Nvidia last April," she said on [[anne-mahlum-175k-to-100m|her episode]], "and that's turned out really, really well for me." Her portfolio was up 20-plus percent since April. She picks individual stocks alongside index positions. She uses daily checking to "build tolerance" for volatility.
 
 The tension in these stories isn't about right or wrong. It's about two different theories of behavior. Travis and Sam believe that looking at your portfolio makes you worse at investing. You see the swings, you panic, you sell at the wrong time. Chuck proved the point at $2.5 billion—the swings become so violent that checking is counterproductive.
 
@@ -49,7 +49,7 @@ Auren Hoffman runs a venture fund and has done 25-plus [[angel-investing|angel d
 
 Rob Walling echoed the sentiment. He allocates aggressively to index funds and avoids individual stock picks. His $10,000 monthly personal [[burn-rate|burn rate]] means he lives well below his means, which gives him the freedom to be boring with investments. He doesn't need to chase returns. He needs to not lose what he's built.
 
-The Hampton Wealth Report confirms the pattern. Index funds dominate across all wealth brackets. Very few founders pick individual stocks seriously. The ones who do—like Anne Mahlum—are outliers. And even Anne keeps the majority of her equity allocation in index positions. The active portion is a small bet on top of a boring base.
+The Hampton Wealth Report confirms the pattern. Index funds dominate across all wealth brackets. Very few founders pick individual stocks seriously. The ones who do—like [[anne-mahlum|Anne Mahlum]]—are outliers. And even Anne keeps the majority of her equity allocation in index positions. The active portion is a small bet on top of a boring base.
 
 The psychology makes sense. Founders already have concentrated exposure to high-risk, high-reward outcomes through their businesses. Adding more concentration in public markets doesn't increase expected returns. It increases the chances of catastrophic loss. So they diversify not because it's optimal but because it's safe. And safe, for people who spent years building something that could fail at any moment, feels like a luxury.
 

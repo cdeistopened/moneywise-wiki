@@ -30,7 +30,7 @@ He's not an outlier. In a Hampton survey of exited founders, 67% reported signif
 
 ## The Wire Hits and Nothing Changes
 
-Alex Hormozi described feeling poorer after [[selling-your-company|selling his company]] than before. The logic is counterintuitive until you think about it for five seconds. He went from owning a cash-flow machine to protecting a static pot of gold. "I gotta take this cash and go buy that amount of cash flow," he said. "It's gonna be hard for me to buy that amount of cash flow with the money that I've got."
+[[alex-hormozi|Alex Hormozi]] described feeling poorer after [[selling-your-company|selling his company]] than before. The logic is counterintuitive until you think about it for five seconds. He went from owning a cash-flow machine to protecting a static pot of gold. "I gotta take this cash and go buy that amount of cash flow," he said. "It's gonna be hard for me to buy that amount of cash flow with the money that I've got."
 
 Josh Payne had pinned his entire existence on one moment. The exit. "It was supposed to fill that hole, and it just didn't. I couldn't believe it." The dark period lasted a year and a half. He had built the company out of fear—fear of not having enough, fear of failure, fear of being nobody. When the exit came, the fear didn't evaporate. It just changed shape.
 

@@ -67,7 +67,7 @@ This is the opposite pathology. Cam could take enormous risks with his lifestyle
 
 Why? Optionality. Flexibility. The knowledge that he can do whatever he wants, whenever he wants, without asking permission from a bank or waiting for an asset to sell.
 
-Nick Huber, with a $50 million net worth, keeps "a couple million just sitting in cash." An interviewer found this remarkable enough to mention. Why let that much sit idle when there are deals to be done?
+[[nick-huber|Nick Huber]], with a $50 million net worth, keeps "a couple million just sitting in cash." An interviewer found this remarkable enough to mention. Why let that much sit idle when there are deals to be done?
 
 Because cash is not idle. Cash is freedom in its purest form. Cash is the ability to act when everyone else needs to wait for financing. Cash is sleeping well when your business has a bad quarter.
 
@@ -228,7 +228,7 @@ The sooner you optimize for the right metric, the sooner the number on your bala
 - Dave, founder interview on liquidity
 - Anastasia, post-exit interview on cash flow
 - Jay Berard, entrepreneur interview
-- Nick Huber, wealth management discussion
+- [[nick-huber|Nick Huber]], wealth management discussion
 - Bryan Johnson, post-exit interview
 - Chris Bakke, net worth and equity discussion
 - Various surveys on net worth distribution and liquidity among high-net-worth individuals

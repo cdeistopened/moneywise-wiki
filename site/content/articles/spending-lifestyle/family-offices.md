@@ -21,7 +21,7 @@ The question isn't whether Cam should fire his advisors. The question is why som
 
 Wealth management exists because at some threshold, money becomes a project that requires different skills than the ones that created it. That threshold isn't a number. It's the moment when the second-order effects of having money become more complex than the first-order problem of making it.
 
-Rob Townsend runs an eight-figure wealth advisory firm, and he's clear about what that moment looks like. It's not when you hit $10 million. It's when you realize that every financial decision now has implications for tax strategy, estate planning, insurance structures, and investment allocation—and you're spending 20 hours a week thinking about it instead of running your business.
+[[67-rob-townsend-the-10m-advisor-who-thinks-youre-investing-all|Rob Townsend]] runs an eight-figure wealth advisory firm, and he's clear about what that moment looks like. It's not when you hit $10 million. It's when you realize that every financial decision now has implications for tax strategy, estate planning, insurance structures, and investment allocation—and you're spending 20 hours a week thinking about it instead of running your business.
 
 "I want to use money as a tool," Townsend says. "People don't buy drills, they buy holes." The job of a wealth advisor isn't to optimize returns—it's to give you back the time and mental bandwidth you're spending on something that isn't your competitive advantage.
 

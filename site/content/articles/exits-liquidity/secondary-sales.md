@@ -11,7 +11,7 @@ date_updated: 2026-02-04
 
 # Secondary Sales
 
-Alex Hormozi took $42 million in distributions from Gym Launch before selling the company for $31 million. His pre-exit liquidity exceeded the exit itself.
+[[alex-hormozi|Alex Hormozi]] took $42 million in distributions from Gym Launch before selling the company for $31 million. His pre-exit liquidity exceeded the exit itself.
 
 This is the pattern most people miss when they think about [[selling-your-company]]. The clean narrative—build, scale, sell—is almost never how it actually works. The most sophisticated founders engineer multiple liquidity moments. They take distributions while running the business. They sell majority stakes but retain equity. They negotiate post-sale instruments that give them another bite if the company resells. The exit is rarely a single event. It's a series of financial decisions spread across years.
 
@@ -103,7 +103,7 @@ The pattern is clear. The founders who understand partial liquidity don't wait f
 
 ## Sources
 
-- [[five-founders-same-exit-value-wildly-different|Five Founders, Same Exit Value, Wildly Different]] (Alex Hormozi, Aaron Galperin, David Sinkinson)
+- [[five-founders-same-exit-value-wildly-different|Five Founders, Same Exit Value, Wildly Different]] ([[alex-hormozi|Alex Hormozi]], Aaron Galperin, David Sinkinson)
 - [[from-500k-personal-monthly-cash-flow-to-a-26m-exit|$500K Personal Monthly Cash Flow to a $26M Exit]] (Marshall Haas)
 - [[the-founder-exit-report|The Founder Exit Report]] (Vineet Hiremath)
 - [[he-sold-for-200m-then-watched-the-business-implode|He Sold for $200M, Then Watched the Business Implode]] (Kory Mitchell)

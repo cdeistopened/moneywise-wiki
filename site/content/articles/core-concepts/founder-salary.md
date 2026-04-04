@@ -105,7 +105,7 @@ The point isn't that every founder should do these things. The point is that fou
 
 ## The $200,000 Month and the $5,000 Month
 
-Neil Patel burns through $200,000 a month. Cam, who's worth $150 million, spends $5,000.
+[[neil-patel|Neil Patel]] burns through $200,000 a month. Cam, who's worth $150 million, spends $5,000.
 
 Neither of them is wrong.
 
@@ -139,11 +139,11 @@ The founders who do well—by whatever definition of "well" matters to them—ar
 
 ## Sources
 
-- [[episodes/81-why-some-founders-dont-pay-themselves|Why Some Founders Don’t Pay Themselves]]
+- [[81-why-some-founders-dont-pay-themselves|Why Some Founders Don’t Pay Themselves]]
 - Andrew Wilkinson interviews
 - Laura Roeder, "How I Quit the Hustle"
 - Ankur Nagpal interviews
-- Neil Patel interviews
+- [[neil-patel|Neil Patel]] interviews
 - Founder compensation industry data (2024)
 
 ## See Also

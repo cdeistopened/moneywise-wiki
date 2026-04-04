@@ -25,7 +25,7 @@ The collection has outperformed many traditional assets over the time he's held 
 
 This same dynamic appears in high-end art collecting. Founders who spend $100,000 on a piece describe it as an asset allocation decision. The historical data supports them—high-end art has appreciated 8-10% annually over long periods. But several Hampton guests describe art purchases as "the one thing I bought that I never want to sell." The investment thesis dissolves under mild questioning. They wanted the art. The potential appreciation gave them permission.
 
-The line between [[lifestyle-inflation]] and alternative investing is thinner than most founders admit. Anne Mahlum's $3.6 million property in the Dominican Republic has appreciated to $5.6 million. That's a 55% return. It's also her vacation house. Both things are true. The investment narrative makes the lifestyle purchase feel strategic rather than indulgent.
+The line between [[lifestyle-inflation]] and alternative investing is thinner than most founders admit. [[anne-mahlum|Anne Mahlum]]'s $3.6 million property in the Dominican Republic has appreciated to $5.6 million. That's a 55% return. It's also her vacation house. Both things are true. The investment narrative makes the lifestyle purchase feel strategic rather than indulgent.
 
 ## The Accidental Crypto Millionaires
 

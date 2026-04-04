@@ -129,7 +129,7 @@ Two founders sold their companies for $40 million each. One kept $20 million. On
 - Tommy Mello interview (My First Million)
 - Eran Galperin interview (My First Million)
 - Travis interview (My First Million)
-- [[episodes/85-five-founders-same-exit-value-wildly-different-payouts|Five Founders, Same Exit Value – Wildly Different Payouts]]
+- [[85-five-founders-same-exit-value-wildly-different-payouts|Five Founders, Same Exit Value – Wildly Different Payouts]]
 - Art market episode (My First Million)
 - Founder salary data compilation (My First Million)
 

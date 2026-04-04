@@ -37,7 +37,7 @@ This is what happens at $100 million. You stop trying to 10x your money and star
 
 Not all real estate serves the same purpose. The confusion comes from using the same word—real estate—for two completely different financial instruments.
 
-Anne Mahlum, worth over $100 million, bought a house for $12 million. She's quick to clarify: "It's not cash-flowing real estate." This is trophy real estate. It costs money to maintain. It doesn't generate income. It's consumption disguised as investment because it appears on a balance sheet.
+[[anne-mahlum|Anne Mahlum]], worth over $100 million, bought a house for $12 million. She's quick to clarify: "It's not cash-flowing real estate." This is trophy real estate. It costs money to maintain. It doesn't generate income. It's consumption disguised as investment because it appears on a balance sheet.
 
 Alex Pekoff's residential real estate portfolio is the opposite. It generates monthly checks. It cash flows. It's a business that happens to involve buildings.
 
@@ -147,9 +147,9 @@ Rob Walling had it right. If you don't have an advantage, you're better off else
 
 ## Sources
 
-- MoneyWise Podcast: Jackie Lamport ($10M vs $100M portfolio allocation analysis)
+- MoneyWise Podcast: Jackie Lamport ([[59-10m-vs-100m-the-difference-between-being-rich-and-really|$10M vs $100M]] portfolio allocation analysis)
 - MoneyWise Podcast: Alex Pekoff (billionaire family real estate strategy)
-- MoneyWise Podcast: Anne Mahlum ($100M+, $12M primary residence)
+- MoneyWise Podcast: [[anne-mahlum|Anne Mahlum]] ($100M+, $12M primary residence)
 - MoneyWise Podcast: Hank ($60M exit, 24,000 sq ft mansion maintenance costs)
 - MoneyWise Podcast: Travis ($50M, Montana property tax analysis)
 - MoneyWise Podcast: Rob Walling (Los Angeles real estate disadvantage)

@@ -9,7 +9,7 @@ date_created: 2026-02-04
 date_updated: 2026-02-04
 ---
 
-Neil Patel once spent $35,000 on bedsheets without realizing it. Not as a conscious splurge. Not as a celebration. The purchase simply disappeared into the monthly churn of expenses that had grown so large that five-figure line items became invisible. This is what happens at the top of the wealth ladder. You stop noticing what you're spending because the numbers have lost their meaning.
+[[neil-patel|Neil Patel]] once spent $35,000 on bedsheets without realizing it. Not as a conscious splurge. Not as a celebration. The purchase simply disappeared into the monthly churn of expenses that had grown so large that five-figure line items became invisible. This is what happens at the top of the wealth ladder. You stop noticing what you're spending because the numbers have lost their meaning.
 
 In 2014, Patel wrote a blog post declaring he only needed $15,000 a month to be happy. Today, he spends $200,000 a month. He attributes the change to marriage and having kids, adding that "it's not really of choice." But buried in that shift is something more interesting than simple family expansion. It's the way lifestyle inflation operates on successful founders: not as a series of deliberate decisions, but as an escalator that starts moving the moment you step on.
 
@@ -27,11 +27,11 @@ When founders pull back from peak spending, certain categories consistently surv
 
 Time purchases include housekeepers, chefs, and assistants. These don't just buy back hours. They buy back mental space. The founder who used to think about meal planning or laundry scheduling now thinks about other things. The cognitive load decreases. The work that matters gets more attention.
 
-Health spending persists because it compounds. Nick Huber pays $3,000 a month for health insurance and spent $100,000 on concierge healthcare for extended family. That's not status spending. That's infrastructure spending. Tommy Mello frames discipline itself as a purchase, noting that "discipline is a massive dopamine release when you do something hard." The founders who maintain extreme wealth tend to treat their bodies like portfolio assets, because that's what they are.
+Health spending persists because it compounds. [[nick-huber|Nick Huber]] pays $3,000 a month for health insurance and spent $100,000 on concierge healthcare for extended family. That's not status spending. That's infrastructure spending. Tommy Mello frames discipline itself as a purchase, noting that "discipline is a massive dopamine release when you do something hard." The founders who maintain extreme wealth tend to treat their bodies like portfolio assets, because that's what they are.
 
 The dream home survives because it becomes a gathering place. Mike Brown talks about "return on happiness" and how his home functions as a venue for founder dinners and relationship building. The house isn't just shelter. It's a tool for maintaining the social infrastructure that makes everything else possible.
 
-Experiences and premium travel remain because they create memories that appreciate. The private jet conversation is more nuanced than it appears. Multiple founders including Preston Holland, Andrew Wilkinson, Nick Huber, Josh Payne, and Scott Galloway have weighed in on [[how-much-does-it-really-cost-to-fly-private|the real costs]]: chartering, fractional ownership, full ownership, depreciation, insurance, crew costs. The math rarely works purely on efficiency. It works on the compound interest of time with family or key relationships.
+Experiences and premium travel remain because they create memories that appreciate. The private jet conversation is more nuanced than it appears. Multiple founders including Preston Holland, Andrew Wilkinson, [[nick-huber|Nick Huber]], Josh Payne, and Scott Galloway have weighed in on [[how-much-does-it-really-cost-to-fly-private|the real costs]]: chartering, fractional ownership, full ownership, depreciation, insurance, crew costs. The math rarely works purely on efficiency. It works on the compound interest of time with family or key relationships.
 
 What doesn't survive: status symbols and flashy cars. One founder bought a souped-up Tesla, felt like a tool, and switched to a pickup truck. The pattern repeats. Initial wealth leads to signaling purchases. The signaling purchases feel hollow. The founder regresses to either utility or authentic preference. The cars that remain in the garage are either genuinely loved or genuinely useful, rarely both.
 

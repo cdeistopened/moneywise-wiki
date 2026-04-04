@@ -21,7 +21,7 @@ Scott Galloway sold his company for thirty-three million dollars. After accounti
 
 Aaron Galperin also sold for around thirty-two million. But he owned ninety percent of the company, had moved to Texas to eliminate state income tax, and structured the deal to maximize his take-home. He netted close to thirty million. Same headline number as Galloway. Ten times the actual payout.
 
-Alex Hormozi sold sixty-six percent of Gym Launch for thirty-one million dollars. After taxes, he kept twenty-two million from the sale. But that's not the whole story. Before selling, he'd taken forty-two million in distributions. His total take from the business wasn't thirty-one million. It was sixty-four million. The sale was the second act, not the finale.
+[[alex-hormozi|Alex Hormozi]] sold sixty-six percent of Gym Launch for thirty-one million dollars. After taxes, he kept twenty-two million from the sale. But that's not the whole story. Before selling, he'd taken forty-two million in distributions. His total take from the business wasn't thirty-one million. It was sixty-four million. The sale was the second act, not the finale.
 
 Marshall Haas sold a controlling stake in his business for just under thirty million. He got eighteen million in cash, another eight million in a seller note, and kept a meaningful equity position that continues to pay him. The deal wasn't an exit. It was a restructuring that gave him liquidity without giving up cash flow.
 
@@ -41,7 +41,7 @@ The factors that determine how much you actually pocket break down into categori
 
 **Taxes** are the second largest bite. Federal capital gains is 20 percent if you held for more than a year, plus 3.8 percent net investment income tax. That's 23.8 percent off the top. Then add state taxes. California takes another 13.3 percent. New York takes 10.9 percent. Texas and Florida take zero. Aaron Galperin's move to Texas wasn't a lifestyle choice. It was a seven-figure tax decision.
 
-Alex Hormozi's twenty-two million after-tax take on a thirty-one-million sale puts his effective tax rate around twenty-nine percent. He likely benefited from Qualified Small Business Stock (QSBS) exemption, which can eliminate up to ten million in federal capital gains if you meet the criteria. Most founders don't even know QSBS exists. The ones who do structure their companies to qualify for it from day one.
+[[alex-hormozi|Alex Hormozi]]'s twenty-two million after-tax take on a thirty-one-million sale puts his effective tax rate around twenty-nine percent. He likely benefited from Qualified Small Business Stock (QSBS) exemption, which can eliminate up to ten million in federal capital gains if you meet the criteria. Most founders don't even know QSBS exists. The ones who do structure their companies to qualify for it from day one.
 
 **Deal structure** is where founders lose the most money through ignorance or optimism. All-cash deals are rare. Most sales involve some combination of upfront cash, earnouts, equity rollovers, and seller financing. Earnouts are the most dangerous. They sound good in theory—you get paid more if the business hits certain targets—but they're really a bet that the acquirer will run your business as well as you did. They usually don't.
 
